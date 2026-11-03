@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "name": "TouchInputSystem",
+    "maps": [
+        {
+            "name": "Touch",
+            "id": "3635d193-dfb7-45bf-a98a-b4f885643e1e",
+            "actions": [
+                {
+                    "name": "Contact",
+                    "type": "Button",
+                    "id": "83f04418-1825-44ca-937e-3288dfbcc67e",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Position",
+                    "type": "PassThrough",
+                    "id": "2edf634b-e734-4cb1-8108-d7f6b67fdcf0",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "79327c0d-12ee-4e1d-aaf3-580bf6e0eb8b",
+                    "path": "<Touchscreen>/primaryTouch/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Contact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "cca5939a-6e12-47e7-a80a-507dcf8074ab",
+                    "path": "<Touchscreen>/primaryTouch/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Position",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

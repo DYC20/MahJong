@@ -1,13 +1,111 @@
+using System;
+using System.Collections.Generic;
+using UnityEditor.DeviceSimulation;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class InputManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private TouchInputSystem touchInputSystem;
+    private Vector2 firstTouchPosition;
+    private Vector2 secondeTouchPosition;
+    private CanvasManager canvasManager;
+    private CardManager card_01;
+    private CardManager card_02;
+
+    private void Awake()
+    {
+        touchInputSystem = new TouchInputSystem();
+        canvasManager = CanvasManager.instance;
+        if (canvasManager == null)
+            Debug.LogError($"{nameof(canvasManager)} is null");
+    }
+
+    private void OnEnable()
+    {
+        touchInputSystem.Enable();
+    }
+
+    private void OnDisable()
+    {
+        touchInputSystem.Disable();
+    }
     void Start()
+    {
+        touchInputSystem.Touch.Contact.started += pressed => StartTouch(pressed);
+        touchInputSystem.Touch.Contact.canceled += unpressed => EndTouch(unpressed);
+        Debug.Log("Touch Started");
+    }
+    private void StartTouch(InputAction.CallbackContext context)
+    {
+        firstTouchPosition = touchInputSystem.Touch.Position.ReadValue<Vector2>();
+        CheckOverlapCard();
+        Debug.Log("Touch Pos: " + firstTouchPosition);
+    }
+
+    private void CheckOverlapCard()
+    {
+        Debug.Log("Check Overlap Card");
+        List<CardManager> cards = new List<CardManager>();
+        
+        if (canvasManager.GetCanvases == null)
+        {
+            Debug.LogError($"{canvasManager.GetCanvases} canvas are null");
+            return;
+        }
+
+        foreach (Canvas canvas in canvasManager.GetCanvases)
+        {
+            cards.AddRange(canvas.GetComponentsInChildren<CardManager>());
+        }
+        foreach (CardManager card in cards)
+        {
+            if (card.IsFaceUp)
+            {
+                RectTransform rect = card.GetComponent<RectTransform>();
+                Canvas canvas = card.GetComponentInParent<Canvas>().rootCanvas;
+
+                Camera uiCamera =
+                    canvas.renderMode == RenderMode.ScreenSpaceOverlay
+                        ? null
+                        : canvas.worldCamera;
+
+                if (RectTransformUtility.RectangleContainsScreenPoint(
+                        rect, firstTouchPosition, uiCamera))
+                {
+                    if (card_01 == null)
+                    {
+                        card_01 = card.SelectCard();
+                    }
+                    else
+                    {
+                        card_02 = card.SelectCard();
+                        CheckCardsValues();
+                    }
+                }
+            }
+
+        }
+    }
+
+    private void CheckCardsValues()
+    {
+        if (card_01.GetCardValues() == card_02.GetCardValues())
+        {
+            Debug.LogError("Card values ARE equal" + card_01.GetCardValues());
+        }
+        else
+        {
+            Debug.LogError("Card values are NOT equal");
+        }
+        card_01 = null;
+        card_02 = null;
+    }
+
+    private void EndTouch(InputAction.CallbackContext context)
     {
         
     }
-
     // Update is called once per frame
     void Update()
     {

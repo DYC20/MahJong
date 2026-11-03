@@ -61,4 +61,14 @@ public class Card_SO : ScriptableObject
     {
         return cardSprite;
     }
+
+    public CardNumber GetCardNumber()
+    {
+        return cardNumber;
+    }
+
+    public CardType GetCardType()
+    {
+        return cardType;
+    }
 }

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = System.Random;
@@ -12,11 +13,14 @@ public class CardManager : MonoBehaviour
     private Image cardImage;
     private Sprite backCardSprite;
     private Color backColor;
-    [SerializeField]private bool isFaceUp;
+    [SerializeField] private bool isFaceUp;
+    public bool IsFaceUp { get => isFaceUp;}
     private Camera MainCamera;
     private Canvas holderCanvas;
     private CanvasManager canvasManager;
     private List<Canvas> upperCanvasList = new List<Canvas>();
+    
+    [SerializeField] private ParticleSystem selectEffect;
     
 
     private void Awake()
@@ -46,6 +50,7 @@ public class CardManager : MonoBehaviour
         if (isFaceUp)
         {
             cardImage.sprite = currentCard.GetCardSprite();
+            cardImage.color = Color.white;
         }
 
         if (!isFaceUp)
@@ -105,6 +110,28 @@ public class CardManager : MonoBehaviour
             if (canvas.sortingOrder > holderCanvas.sortingOrder)
                 upperCanvasList.Add(canvas);
         }
+    }
+
+    public CardManager SelectCard()
+    {
+        RectTransform rect = GetComponent<RectTransform>();
+        Vector3 pos = rect.TransformPoint(rect.rect.center);
+        Instantiate(selectEffect, pos, Quaternion.identity);
+        Debug.Log("Selected card");
+
+        return this;
+    }
+
+    public (Card_SO.CardNumber, Card_SO.CardType) GetCardValues()
+    {
+        return (currentCard.GetCardNumber(),currentCard.GetCardType());
+    }
+
+    private void OnDrawGizmos()
+    {
+        Vector2 cardPosition = RectTransformUtility.WorldToScreenPoint(MainCamera, MainCamera.transform.position);
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawSphere(cardPosition,1);
     }
 
     // Update is called once per frame

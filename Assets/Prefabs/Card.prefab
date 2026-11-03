@@ -36,7 +36,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 117.14, y: 175.85}
+  m_SizeDelta: {x: 298.1, y: 447.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2306471809976536874
 CanvasRenderer:
@@ -60,7 +60,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -94,3 +94,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 0fe77d1b6bab42e469c06870a089e96d, type: 2}
   - {fileID: 11400000, guid: 4ea6cc0b82794f44aa7ba8354f5989ca, type: 2}
   isFaceUp: 0
+  selectEffect: {fileID: 5148390597205181141, guid: 4fc8c2c5a781cc242ad8f014ff75aa84, type: 3}
