@@ -40,7 +40,7 @@ public class InputManager : MonoBehaviour
     {
         firstTouchPosition = touchInputSystem.Touch.Position.ReadValue<Vector2>();
         CheckOverlapCard();
-        Debug.Log("Touch Pos: " + firstTouchPosition);
+//        Debug.Log("Touch Pos: " + firstTouchPosition);
     }
 
     private void CheckOverlapCard()

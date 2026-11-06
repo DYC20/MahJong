@@ -8,8 +8,12 @@ using Random = System.Random;
 public class CardManager : MonoBehaviour
 {
     [SerializeField] private List<Card_SO> availableCards = new List<Card_SO>();
-    private Card_SO currentCard; 
-    
+    [SerializeField] private GameObject OutlineImage;
+    [SerializeField] private ParticleSystem selectionPS;
+    private Card_SO currentCard;
+
+    private MaterialTransition materialTransition;
+    //private Material outlineMat;
     private Image cardImage;
     private Sprite backCardSprite;
     private Color backColor;
@@ -19,29 +23,45 @@ public class CardManager : MonoBehaviour
     private Canvas holderCanvas;
     private CanvasManager canvasManager;
     private List<Canvas> upperCanvasList = new List<Canvas>();
-    
-    [SerializeField] private ParticleSystem selectEffect;
-    
+
+
 
     private void Awake()
     {
+        cardImage = GetComponent<Image>();
         MainCamera = Camera.main;
         canvasManager = CanvasManager.instance;
         holderCanvas = GetComponentInParent<Canvas>();
+        //outlineMat = OutlineImage.GetComponent<Renderer>().material;
+        materialTransition = GetComponentInChildren<MaterialTransition>();
+        gameObject.SetActive(false);
     }
 
     private void OnEnable()
     {
+        canvasManager = CanvasManager.instance;
+        holderCanvas = GetComponentInParent<Canvas>();
+        if (availableCards.Count == 0)
+        {
+            Debug.LogError("No available cards assigned.", this);
+            return;
+        }
         int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
         currentCard = availableCards[randomCardIndex];
         backCardSprite = currentCard.GetBackSprite();
         backColor = currentCard.GetBackColor();
-        AssignCard();
+        FlipCard();
+    }
+
+    private void OnDisable()
+    {
+        if (cardImage != null)
+            cardImage.sprite = null;
     }
 
     private void Start()
     {
-        FlipCard();
+
     }
 
     private void AssignCard()
@@ -57,40 +77,34 @@ public class CardManager : MonoBehaviour
         {
             cardImage.sprite = backCardSprite;
             cardImage.color = backColor;
-            Debug.Log("Back color: " + cardImage.color);
+            //Debug.Log("Back color: " + cardImage.color);
         }
     }
 
     private void FlipCard()
     {
-        if (isFaceUp)
-            return;
-        if (!CheckIfCovered())
-        {
-            isFaceUp = true;
-            AssignCard();
-        }
+        isFaceUp = !CheckIfCovered();
+        AssignCard();
     }
 
     private bool CheckIfCovered()
     {
-        Rect lowerRect = new Rect();
-        Rect upperRect = new Rect();
+        Rect lowerRect = GetCardRect(GetComponent<RectTransform>(), holderCanvas);
         CheckUpperCanvases();
         foreach (Canvas canvas in upperCanvasList)
         {
-            lowerRect = GetCardRect(GetComponent<RectTransform>(), holderCanvas);
-            upperRect = GetCardRect(canvas.GetComponent<RectTransform>(), canvas);
+            Rect upperRect = GetCardRect(canvas.GetComponent<RectTransform>(), canvas);
+            if (lowerRect.Overlaps(upperRect))
+                return true;
         }
-        bool isCovered = lowerRect.Overlaps(upperRect);
-        return isCovered;
+        return false;
     }
 
     private Rect GetCardRect(RectTransform card, Canvas canvas)
     {
         Vector3 [] cardCorners = new Vector3[4];
         card.GetWorldCorners(cardCorners);
-        
+
         Vector2 min = new Vector2(float.PositiveInfinity, float.PositiveInfinity);
         Vector2 max = new Vector2(float.NegativeInfinity, float.NegativeInfinity);
 
@@ -105,6 +119,7 @@ public class CardManager : MonoBehaviour
 
     private void CheckUpperCanvases()
     {
+        upperCanvasList.Clear();
         foreach (Canvas canvas in canvasManager.GetCanvases)
         {
             if (canvas.sortingOrder > holderCanvas.sortingOrder)
@@ -116,7 +131,8 @@ public class CardManager : MonoBehaviour
     {
         RectTransform rect = GetComponent<RectTransform>();
         Vector3 pos = rect.TransformPoint(rect.rect.center);
-        Instantiate(selectEffect, pos, Quaternion.identity);
+        selectionPS.Play();
+        materialTransition.StartCoroutine(materialTransition.LerpMaterial());
         Debug.Log("Selected card");
 
         return this;
@@ -137,6 +153,6 @@ public class CardManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 }

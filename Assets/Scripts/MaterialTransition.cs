@@ -1,0 +1,53 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.UI;
+
+public class MaterialTransition : MonoBehaviour
+{
+    [SerializeField] private List<string> propertiesNames = new List<string>();
+    [SerializeField] private float lerpSpeed = 1.0f;
+    private readonly List<int> propertiesID = new List<int>();
+    private Image image;
+    private Material newMaterial;
+    
+    void Start()
+    {
+        propertiesID.Clear();
+        image = GetComponent<Image>();
+        newMaterial = new Material(image.material);
+        image.material = newMaterial;
+        for (int i = 0; i < propertiesNames.Count; i++)
+        {
+            string currentName = propertiesNames[i];
+            propertiesID.Add(Shader.PropertyToID(currentName));
+        }
+    }
+
+    public IEnumerator LerpMaterial()
+    {
+        for (int i = 0; i < propertiesID.Count; i++)
+        {
+            string currentName = propertiesNames[i];
+            int propertyIndex = newMaterial.shader.FindPropertyIndex(currentName);
+            ShaderPropertyType propertyType = newMaterial.shader.GetPropertyType(propertyIndex);
+
+            switch (propertyType)
+            {
+                case ShaderPropertyType.Float:
+                    float startValue = newMaterial.GetFloat(propertiesID[i]);
+                    float endValue = newMaterial.GetFloat(propertiesID[i])+1f;
+                    newMaterial.SetFloat(propertiesID[i], Mathf.Lerp(startValue, endValue,
+                        lerpSpeed));
+                    break;
+            }
+        }
+        yield return new WaitForSeconds(lerpSpeed);
+    }
+
+    void Update()
+    {
+        
+    }
+}
