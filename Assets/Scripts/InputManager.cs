@@ -76,37 +76,41 @@ public class InputManager : MonoBehaviour
                 
                 if (touchOnRect)
                 {
-                    if (card_01 == null)
+                    if (rect_01 == rect)
+                    {
+                        if (rect_01.gameObject.GetComponentInChildren<MaterialTransition>().IsSelected)
+                        {
+                            card.UnselectCard();
+                            card_01 = null;
+                            rect_01 = null;
+                            return;
+                        }
+                       
+                    }
+                    else if (rect_02 == rect)
+                    {
+                        if (rect_02.gameObject.GetComponentInChildren<MaterialTransition>().IsSelected)
+                        {
+                            card.UnselectCard();
+                            card_02 = null;
+                            rect_02 = null;
+                            return;
+                        }
+                    }
+                    else if (card_01 == null)
                     {
                         card_01 = card.SelectCard();
                         rect_01 =  card_01.GetComponent<RectTransform>();
+                        return;
                     }
-                    else
+                    else if  (card_02 == null)
                     {
                         card_02 = card.SelectCard();
                         rect_02 = card_02.GetComponent<RectTransform>();
                         CheckCardsValues();
                     }
-                    
-                    if (card_01 != null && card_01.GetComponent<MaterialTransition>().IsSelected)
-                    {
-                        if (rect_01 == rect)
-                        {
-                            card.UnselectCard();
-                            card_01 = null;
-                        }
-                    }
-                    if (card_02 != null && card_02.GetComponent<MaterialTransition>().IsSelected)
-                    {
-                        if (rect_02 == rect)
-                        {
-                            card.UnselectCard();
-                            card_02 = null;
-                        }
-                    }
                 }
             }
-
         }
     }
 
@@ -115,13 +119,18 @@ public class InputManager : MonoBehaviour
         if (card_01.GetCardValues() == card_02.GetCardValues())
         {
             Debug.LogError("Card values ARE equal" + card_01.GetCardValues());
+            card_01.UnselectCard();
+            card_02.UnselectCard();
+            card_01.Match();
+            card_02.Match();
+            card_01 = null;
+            card_02 = null;
         }
         else
         {
             Debug.LogError("Card values are NOT equal");
         }
-        card_01 = null;
-        card_02 = null;
+
     }
 
     private void EndTouch(InputAction.CallbackContext context)

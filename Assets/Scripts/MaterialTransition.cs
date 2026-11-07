@@ -12,7 +12,7 @@ public class MaterialTransition : MonoBehaviour
     private Image image;
     private Material newMaterial;
     private bool isSelected = false;
-    public bool IsSelected { get => isSelected;}
+    public bool IsSelected { get => isSelected; set => isSelected = value;}
     
     void Start()
     {
@@ -44,6 +44,7 @@ public class MaterialTransition : MonoBehaviour
                         lerpSpeed));
                     break;
             }
+            Debug.Log("material float value on select" + newMaterial.GetFloat(propertiesID[i]));
         }
         yield return new WaitForSeconds(lerpSpeed);
         isSelected =  true;
@@ -65,6 +66,7 @@ public class MaterialTransition : MonoBehaviour
                         lerpSpeed));
                     break;
             }
+            Debug.Log("material float value on deselect" + newMaterial.GetFloat(propertiesID[i]));
         }
         yield return new WaitForSeconds(lerpSpeed);
     }

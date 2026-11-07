@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 using Random = System.Random;
 
@@ -23,6 +24,7 @@ public class CardManager : MonoBehaviour
     private Canvas holderCanvas;
     private CanvasManager canvasManager;
     private List<Canvas> upperCanvasList = new List<Canvas>();
+    private Color startColor;
 
 
 
@@ -34,6 +36,7 @@ public class CardManager : MonoBehaviour
         holderCanvas = GetComponentInParent<Canvas>();
         //outlineMat = OutlineImage.GetComponent<Renderer>().material;
         materialTransition = GetComponentInChildren<MaterialTransition>();
+        startColor = cardImage.color;
         gameObject.SetActive(false);
     }
 
@@ -70,7 +73,7 @@ public class CardManager : MonoBehaviour
         if (isFaceUp)
         {
             cardImage.sprite = currentCard.GetCardSprite();
-            cardImage.color = Color.white;
+            cardImage.color = startColor;
         }
 
         if (!isFaceUp)
@@ -141,6 +144,15 @@ public class CardManager : MonoBehaviour
     public void UnselectCard()
     {
         materialTransition.StartCoroutine(materialTransition.UnselectMaterial());
+        materialTransition.IsSelected =  false;
+    }
+
+    public void Match()
+    {
+        selectionPS.Play();
+        Color cardColor = cardImage.color;
+        cardColor.a = 0;
+        cardImage.color = cardColor;
     }
 
     public (Card_SO.CardNumber, Card_SO.CardType) GetCardValues()
