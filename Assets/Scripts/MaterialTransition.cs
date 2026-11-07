@@ -11,6 +11,8 @@ public class MaterialTransition : MonoBehaviour
     private readonly List<int> propertiesID = new List<int>();
     private Image image;
     private Material newMaterial;
+    private bool isSelected = false;
+    public bool IsSelected { get => isSelected;}
     
     void Start()
     {
@@ -25,7 +27,7 @@ public class MaterialTransition : MonoBehaviour
         }
     }
 
-    public IEnumerator LerpMaterial()
+    public IEnumerator SelectMaterial()
     {
         for (int i = 0; i < propertiesID.Count; i++)
         {
@@ -44,7 +46,29 @@ public class MaterialTransition : MonoBehaviour
             }
         }
         yield return new WaitForSeconds(lerpSpeed);
+        isSelected =  true;
     }
+    public IEnumerator UnselectMaterial()
+    {
+        for (int i = 0; i < propertiesID.Count; i++)
+        {
+            string currentName = propertiesNames[i];
+            int propertyIndex = newMaterial.shader.FindPropertyIndex(currentName);
+            ShaderPropertyType propertyType = newMaterial.shader.GetPropertyType(propertyIndex);
+
+            switch (propertyType)
+            {
+                case ShaderPropertyType.Float:
+                    float startValue = newMaterial.GetFloat(propertiesID[i]);
+                    float endValue = newMaterial.GetFloat(propertiesID[i])-1f;
+                    newMaterial.SetFloat(propertiesID[i], Mathf.Lerp(startValue, endValue,
+                        lerpSpeed));
+                    break;
+            }
+        }
+        yield return new WaitForSeconds(lerpSpeed);
+    }
+
 
     void Update()
     {

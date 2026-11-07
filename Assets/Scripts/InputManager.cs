@@ -12,6 +12,8 @@ public class InputManager : MonoBehaviour
     private CanvasManager canvasManager;
     private CardManager card_01;
     private CardManager card_02;
+    private RectTransform rect_01;
+    private RectTransform rect_02;
 
     private void Awake()
     {
@@ -69,18 +71,38 @@ public class InputManager : MonoBehaviour
                     canvas.renderMode == RenderMode.ScreenSpaceOverlay
                         ? null
                         : canvas.worldCamera;
-
-                if (RectTransformUtility.RectangleContainsScreenPoint(
-                        rect, firstTouchPosition, uiCamera))
+                bool touchOnRect = RectTransformUtility.RectangleContainsScreenPoint(
+                    rect, firstTouchPosition, uiCamera);
+                
+                if (touchOnRect)
                 {
                     if (card_01 == null)
                     {
                         card_01 = card.SelectCard();
+                        rect_01 =  card_01.GetComponent<RectTransform>();
                     }
                     else
                     {
                         card_02 = card.SelectCard();
+                        rect_02 = card_02.GetComponent<RectTransform>();
                         CheckCardsValues();
+                    }
+                    
+                    if (card_01 != null && card_01.GetComponent<MaterialTransition>().IsSelected)
+                    {
+                        if (rect_01 == rect)
+                        {
+                            card.UnselectCard();
+                            card_01 = null;
+                        }
+                    }
+                    if (card_02 != null && card_02.GetComponent<MaterialTransition>().IsSelected)
+                    {
+                        if (rect_02 == rect)
+                        {
+                            card.UnselectCard();
+                            card_02 = null;
+                        }
                     }
                 }
             }

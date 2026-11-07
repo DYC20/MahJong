@@ -61,7 +61,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.8238993, g: 0.8238993, b: 0.8238993, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -164,7 +164,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5566636437844403046, guid: 3d78ac23382fbdc4e90a500ef5bfb251, type: 3}
+  m_Sprite: {fileID: -3532610870870422692, guid: 41ea5f1b14daeb5488ca2e18af9de193, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

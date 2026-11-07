@@ -132,10 +132,15 @@ public class CardManager : MonoBehaviour
         RectTransform rect = GetComponent<RectTransform>();
         Vector3 pos = rect.TransformPoint(rect.rect.center);
         selectionPS.Play();
-        materialTransition.StartCoroutine(materialTransition.LerpMaterial());
+        materialTransition.StartCoroutine(materialTransition.SelectMaterial());
         Debug.Log("Selected card");
 
         return this;
+    }
+
+    public void UnselectCard()
+    {
+        materialTransition.StartCoroutine(materialTransition.UnselectMaterial());
     }
 
     public (Card_SO.CardNumber, Card_SO.CardType) GetCardValues()

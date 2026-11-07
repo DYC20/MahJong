@@ -58,7 +58,7 @@ Material:
     - _UIMaskSoftnessY: 1
     m_Colors:
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
-    - _Color: {r: 7.1830645, g: 7.8609505, b: 1.1618378, a: 0}
+    - _Color: {r: 4, g: 1.8778205, b: 0, a: 0}
     - _Offset: {r: 0, g: 0.02, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

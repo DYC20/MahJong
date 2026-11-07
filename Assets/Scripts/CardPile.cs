@@ -12,6 +12,7 @@ public class CardPile : MonoBehaviour
     [SerializeField] private CardsAmount cardsAmount;
     [SerializeField] private int numberOfCards;
     [SerializeField] private int2 randomNumberOfCards;
+    [SerializeField] private float padding;
     private int cardsInPlay;
     public int CardsInPlay  { get { return cardsInPlay; } }
     bool isRandom;
@@ -55,7 +56,7 @@ public class CardPile : MonoBehaviour
         float cardHeight = cardRect.rect.height * Mathf.Abs(cardRect.localScale.y);
         int columns = Mathf.FloorToInt(Mathf.Sqrt(cardsInPlay));
         int rows = Mathf.CeilToInt((float)cardsInPlay / columns);
-        gridSize = new Vector2(columns * cardWidth, rows * cardHeight);
+        gridSize = new Vector2(columns * (cardWidth + padding), rows * (cardHeight + padding));
         gridPosition = gridSize / 2f;
     }
 // PopulateGrid called from CardsPool
@@ -83,8 +84,8 @@ public class CardPile : MonoBehaviour
             cardRect.sizeDelta = prefabRect.rect.size;
             cardRect.localRotation = Quaternion.identity;
             cardRect.localPosition = new Vector3(
-                -gridPosition.x + (column + cardRect.pivot.x) * cardWidth,
-                gridPosition.y - (row + 1f - cardRect.pivot.y) * cardHeight,
+                -gridPosition.x + (column + cardRect.pivot.x) * (cardWidth + padding),
+                gridPosition.y - (row + 1f - cardRect.pivot.y) * (cardHeight + padding),
                 0f);
         }
     }
