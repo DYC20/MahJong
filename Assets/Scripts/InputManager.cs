@@ -99,13 +99,13 @@ public class InputManager : MonoBehaviour
                     }
                     else if (card_01 == null)
                     {
-                        card_01 = card.SelectCard();
+                        card_01 = card.SelectCard(true);
                         rect_01 =  card_01.GetComponent<RectTransform>();
                         return;
                     }
                     else if  (card_02 == null)
                     {
-                        card_02 = card.SelectCard();
+                        card_02 = card.SelectCard(false);
                         rect_02 = card_02.GetComponent<RectTransform>();
                         CheckCardsValues();
                     }

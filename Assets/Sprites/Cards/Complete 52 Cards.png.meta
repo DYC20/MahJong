@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 9be2bdb66fc98284a8040f180a5b1af0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7885165684042145682
+    second: Complete 52 Cards_0
+  - first:
+      213: -532106799552176698
+    second: Complete 52 Cards_1
+  - first:
+      213: 9115029279701039296
+    second: Complete 52 Cards_2
+  - first:
+      213: 5781886961818289865
+    second: Complete 52 Cards_3
+  - first:
+      213: 466104763175747320
+    second: Complete 52 Cards_4
+  - first:
+      213: -8275749848289711866
+    second: Complete 52 Cards_5
+  - first:
+      213: 1311224850300990041
+    second: Complete 52 Cards_6
+  - first:
+      213: 4452884522614862159
+    second: Complete 52 Cards_7
+  - first:
+      213: 7637611254779969303
+    second: Complete 52 Cards_8
+  - first:
+      213: 7356988495592344942
+    second: Complete 52 Cards_9
+  - first:
+      213: -1754550222110938707
+    second: Complete 52 Cards_10
+  - first:
+      213: -4932869823517338074
+    second: Complete 52 Cards_11
+  - first:
+      213: -4133633833726914395
+    second: Complete 52 Cards_12
+  - first:
+      213: -4581842248467119014
+    second: Complete 52 Cards_13
+  - first:
+      213: 2101105477919964798
+    second: Complete 52 Cards_14
+  - first:
+      213: -8754024431215907688
+    second: Complete 52 Cards_15
+  - first:
+      213: 3073460482003093739
+    second: Complete 52 Cards_16
+  - first:
+      213: -1063768657301947296
+    second: Complete 52 Cards_17
+  - first:
+      213: -2271735657193022216
+    second: Complete 52 Cards_18
+  - first:
+      213: -3943097208672311020
+    second: Complete 52 Cards_19
+  - first:
+      213: -6757846985692397172
+    second: Complete 52 Cards_20
+  - first:
+      213: 5338322900266840052
+    second: Complete 52 Cards_21
+  - first:
+      213: -3163495020129486108
+    second: Complete 52 Cards_22
+  - first:
+      213: 4006999638036852069
+    second: Complete 52 Cards_23
+  - first:
+      213: -291583352389635966
+    second: Complete 52 Cards_24
+  - first:
+      213: -1309510450741405317
+    second: Complete 52 Cards_25
+  - first:
+      213: -8872123581895064825
+    second: Complete 52 Cards_26
+  - first:
+      213: 7922519177226439249
+    second: Complete 52 Cards_27
+  - first:
+      213: 6839643212241606409
+    second: Complete 52 Cards_28
+  - first:
+      213: -9156060914704284715
+    second: Complete 52 Cards_29
+  - first:
+      213: 770139011336425058
+    second: Complete 52 Cards_30
+  - first:
+      213: -4406509411430699025
+    second: Complete 52 Cards_31
+  - first:
+      213: -6519152472319282328
+    second: Complete 52 Cards_32
+  - first:
+      213: 5974984521880121010
+    second: Complete 52 Cards_33
+  - first:
+      213: 6397853874148010539
+    second: Complete 52 Cards_34
+  - first:
+      213: -7625369102396028298
+    second: Complete 52 Cards_35
+  - first:
+      213: -4885565585784326434
+    second: Complete 52 Cards_36
+  - first:
+      213: -1696631495666223901
+    second: Complete 52 Cards_37
+  - first:
+      213: -1553141084730809801
+    second: Complete 52 Cards_38
+  - first:
+      213: -4350965805233208219
+    second: Complete 52 Cards_39
+  - first:
+      213: 6806627344874549065
+    second: Complete 52 Cards_40
+  - first:
+      213: 472560688236470245
+    second: Complete 52 Cards_41
+  - first:
+      213: 884961088290918909
+    second: Complete 52 Cards_42
+  - first:
+      213: -8666475076055524686
+    second: Complete 52 Cards_43
+  - first:
+      213: 3417319359468418349
+    second: Complete 52 Cards_44
+  - first:
+      213: -5866352929371098867
+    second: Complete 52 Cards_45
+  - first:
+      213: -3270280099470124121
+    second: Complete 52 Cards_46
+  - first:
+      213: -1427428702397679984
+    second: Complete 52 Cards_47
+  - first:
+      213: -6138502750159597392
+    second: Complete 52 Cards_48
+  - first:
+      213: -8114834692022941193
+    second: Complete 52 Cards_49
+  - first:
+      213: 1999115103737077195
+    second: Complete 52 Cards_50
+  - first:
+      213: -8943777717384642569
+    second: Complete 52 Cards_51
+  - first:
+      213: -8495266512916424416
+    second: Complete 52 Cards_52
+  - first:
+      213: 5224491476076764704
+    second: Complete 52 Cards_53
+  - first:
+      213: 6554221346220856849
+    second: Complete 52 Cards_54
+  - first:
+      213: -3801231245297215698
+    second: Complete 52 Cards_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Complete 52 Cards_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 923
+        width: 105
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f9e68896cbd6d60800000000000000
+      internalID: 7885165684042145682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 923
+        width: 105
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd5f1e5fa39d98f0800000000000000
+      internalID: -532106799552176698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_2
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 923
+        width: 105
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c87ddd16d61f7e70800000000000000
+      internalID: 9115029279701039296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_3
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 923
+        width: 105
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c644aade836d3050800000000000000
+      internalID: 5781886961818289865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_4
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 753
+        width: 108
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe353500dfe77600800000000000000
+      internalID: 466104763175747320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_5
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 753
+        width: 109
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609e2ba1c51a62d80800000000000000
+      internalID: -8275749848289711866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_6
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 753
+        width: 106
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952fadedd08623210800000000000000
+      internalID: 1311224850300990041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 753
+        width: 106
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f413b4481e2dbcd30800000000000000
+      internalID: 4452884522614862159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_8
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 753
+        width: 107
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f7fad68fe3ef960800000000000000
+      internalID: 7637611254779969303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_9
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 753
+        width: 106
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dca68ce06491660800000000000000
+      internalID: 7356988495592344942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_10
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 753
+        width: 106
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9ae767ed596a7e0800000000000000
+      internalID: -1754550222110938707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_11
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 753
+        width: 107
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626510ee70dea8bb0800000000000000
+      internalID: -4932869823517338074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_12
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 753
+        width: 108
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0db2ddde162a6c0800000000000000
+      internalID: -4133633833726914395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_13
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 753
+        width: 106
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a548d3b20c60a60c0800000000000000
+      internalID: -4581842248467119014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_14
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 753
+        width: 106
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7efb0fcc40a82d10800000000000000
+      internalID: 2101105477919964798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_15
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 753
+        width: 108
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ce84e1925738680800000000000000
+      internalID: -8754024431215907688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_16
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 753
+        width: 108
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8cef4460027aa20800000000000000
+      internalID: 3073460482003093739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 552
+        width: 108
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cb252da0cbc31f0800000000000000
+      internalID: -1063768657301947296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_18
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 552
+        width: 108
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcdb69b47c2970e0800000000000000
+      internalID: -2271735657193022216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_19
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 552
+        width: 105
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419a04aeafd4749c0800000000000000
+      internalID: -3943097208672311020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_20
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 552
+        width: 107
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c814c5b98fd4732a0800000000000000
+      internalID: -6757846985692397172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_21
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 552
+        width: 107
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffecb6e468851a40800000000000000
+      internalID: 5338322900266840052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 552
+        width: 106
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaf6744a020914d0800000000000000
+      internalID: -3163495020129486108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_23
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 552
+        width: 107
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d2e48d0f8bb9730800000000000000
+      internalID: 4006999638036852069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_24
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 552
+        width: 106
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280f5626c7614fbf0800000000000000
+      internalID: -291583352389635966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_25
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 552
+        width: 107
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7995e1ee2fa3dde0800000000000000
+      internalID: -1309510450741405317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_26
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 552
+        width: 106
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70347c9db92efd480800000000000000
+      internalID: -8872123581895064825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_27
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 552
+        width: 106
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a4dc4673172fd60800000000000000
+      internalID: 7922519177226439249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_28
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 552
+        width: 107
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9079218734b4bee50800000000000000
+      internalID: 6839643212241606409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_29
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 552
+        width: 108
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d38635eb132fe080800000000000000
+      internalID: -9156060914704284715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_30
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 350
+        width: 108
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ec066b95510ba00800000000000000
+      internalID: 770139011336425058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_31
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 350
+        width: 108
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefe148790fe8d2c0800000000000000
+      internalID: -4406509411430699025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_32
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 350
+        width: 105
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863bccacd515785a0800000000000000
+      internalID: -6519152472319282328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 350
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be2f1d04c86be250800000000000000
+      internalID: 5974984521880121010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_34
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 350
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ae275833eb9c850800000000000000
+      internalID: 6397853874148010539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_35
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 350
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a027ac33f3d2690800000000000000
+      internalID: -7625369102396028298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_36
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 350
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6b37c0cfbf23cb0800000000000000
+      internalID: -4885565585784326434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_37
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 350
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e43312d4aa5478e0800000000000000
+      internalID: -1696631495666223901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_38
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 350
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7322e8e8962227ae0800000000000000
+      internalID: -1553141084730809801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_39
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 350
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564043d07a34e93c0800000000000000
+      internalID: -4350965805233208219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_40
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 350
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f25b1d18ff57e50800000000000000
+      internalID: 6806627344874549065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_41
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 350
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef1625317fde8600800000000000000
+      internalID: 472560688236470245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_42
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 350
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df19f9bcb63084c00800000000000000
+      internalID: 884961088290918909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_43
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 147
+        width: 108
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba1fe4d5de7ab780800000000000000
+      internalID: -8666475076055524686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_44
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 147
+        width: 108
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d253e290ad1cc6f20800000000000000
+      internalID: 3417319359468418349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_45
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 147
+        width: 105
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0173cd8717869ea0800000000000000
+      internalID: -5866352929371098867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_46
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 147
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abdd038391ad92d0800000000000000
+      internalID: -3270280099470124121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_47
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 147
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096b3637821c03ce0800000000000000
+      internalID: -1427428702397679984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_48
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 147
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b09afb9548afcaa0800000000000000
+      internalID: -6138502750159597392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_49
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 147
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9c4f287d0526f80800000000000000
+      internalID: -8114834692022941193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_50
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 147
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcddd5758984ebb10800000000000000
+      internalID: 1999115103737077195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_51
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 147
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fffb3d5d8151e380800000000000000
+      internalID: -8943777717384642569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_52
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 147
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0295859cd10ca1a80800000000000000
+      internalID: -8495266512916424416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_53
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 147
+        width: 106
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e9c93215f118840800000000000000
+      internalID: 5224491476076764704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_54
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 147
+        width: 107
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116d6c0b69545fa50800000000000000
+      internalID: 6554221346220856849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Complete 52 Cards_55
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 147
+        width: 108
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2791fa72505f3bc0800000000000000
+      internalID: -3801231245297215698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Complete 52 Cards_0: 7885165684042145682
+      Complete 52 Cards_1: -532106799552176698
+      Complete 52 Cards_10: -1754550222110938707
+      Complete 52 Cards_11: -4932869823517338074
+      Complete 52 Cards_12: -4133633833726914395
+      Complete 52 Cards_13: -4581842248467119014
+      Complete 52 Cards_14: 2101105477919964798
+      Complete 52 Cards_15: -8754024431215907688
+      Complete 52 Cards_16: 3073460482003093739
+      Complete 52 Cards_17: -1063768657301947296
+      Complete 52 Cards_18: -2271735657193022216
+      Complete 52 Cards_19: -3943097208672311020
+      Complete 52 Cards_2: 9115029279701039296
+      Complete 52 Cards_20: -6757846985692397172
+      Complete 52 Cards_21: 5338322900266840052
+      Complete 52 Cards_22: -3163495020129486108
+      Complete 52 Cards_23: 4006999638036852069
+      Complete 52 Cards_24: -291583352389635966
+      Complete 52 Cards_25: -1309510450741405317
+      Complete 52 Cards_26: -8872123581895064825
+      Complete 52 Cards_27: 7922519177226439249
+      Complete 52 Cards_28: 6839643212241606409
+      Complete 52 Cards_29: -9156060914704284715
+      Complete 52 Cards_3: 5781886961818289865
+      Complete 52 Cards_30: 770139011336425058
+      Complete 52 Cards_31: -4406509411430699025
+      Complete 52 Cards_32: -6519152472319282328
+      Complete 52 Cards_33: 5974984521880121010
+      Complete 52 Cards_34: 6397853874148010539
+      Complete 52 Cards_35: -7625369102396028298
+      Complete 52 Cards_36: -4885565585784326434
+      Complete 52 Cards_37: -1696631495666223901
+      Complete 52 Cards_38: -1553141084730809801
+      Complete 52 Cards_39: -4350965805233208219
+      Complete 52 Cards_4: 466104763175747320
+      Complete 52 Cards_40: 6806627344874549065
+      Complete 52 Cards_41: 472560688236470245
+      Complete 52 Cards_42: 884961088290918909
+      Complete 52 Cards_43: -8666475076055524686
+      Complete 52 Cards_44: 3417319359468418349
+      Complete 52 Cards_45: -5866352929371098867
+      Complete 52 Cards_46: -3270280099470124121
+      Complete 52 Cards_47: -1427428702397679984
+      Complete 52 Cards_48: -6138502750159597392
+      Complete 52 Cards_49: -8114834692022941193
+      Complete 52 Cards_5: -8275749848289711866
+      Complete 52 Cards_50: 1999115103737077195
+      Complete 52 Cards_51: -8943777717384642569
+      Complete 52 Cards_52: -8495266512916424416
+      Complete 52 Cards_53: 5224491476076764704
+      Complete 52 Cards_54: 6554221346220856849
+      Complete 52 Cards_55: -3801231245297215698
+      Complete 52 Cards_6: 1311224850300990041
+      Complete 52 Cards_7: 4452884522614862159
+      Complete 52 Cards_8: 7637611254779969303
+      Complete 52 Cards_9: 7356988495592344942
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

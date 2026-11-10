@@ -9,7 +9,8 @@ using Random = System.Random;
 public class CardManager : MonoBehaviour
 {
     [SerializeField] private List<Card_SO> availableCards = new List<Card_SO>();
-    [SerializeField] private GameObject OutlineImage;
+    [SerializeField] private GameObject OutlineImage_A;
+    [SerializeField] private GameObject OutlineImage_B;
     [SerializeField] private ParticleSystem selectionPS;
     private Card_SO currentCard;
 
@@ -130,15 +131,29 @@ public class CardManager : MonoBehaviour
         }
     }
 
-    public CardManager SelectCard()
+    public CardManager SelectCard(bool isA)
     {
         RectTransform rect = GetComponent<RectTransform>();
         Vector3 pos = rect.TransformPoint(rect.rect.center);
         selectionPS.Play();
+        
+        materialTransition = GetOutlineMaterial(isA);
         materialTransition.StartCoroutine(materialTransition.SelectMaterial());
         Debug.Log("Selected card");
 
         return this;
+    }
+
+    private MaterialTransition GetOutlineMaterial(bool isA)
+    {
+        if (isA)
+        {
+            return OutlineImage_A.gameObject.GetComponent<MaterialTransition>();
+        }
+        else
+        {
+            return OutlineImage_B.gameObject.GetComponent<MaterialTransition>();
+        }
     }
 
     public void UnselectCard()
@@ -162,9 +177,13 @@ public class CardManager : MonoBehaviour
 
     private void OnDrawGizmos()
     {
-        Vector2 cardPosition = RectTransformUtility.WorldToScreenPoint(MainCamera, MainCamera.transform.position);
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawSphere(cardPosition,1);
+        if (RectTransformUtility.WorldToScreenPoint(MainCamera, MainCamera.transform.position) != null)
+        {
+              Vector2 cardPosition = RectTransformUtility.WorldToScreenPoint(MainCamera, MainCamera.transform.position);
+              Gizmos.color = Color.yellow;
+              Gizmos.DrawSphere(cardPosition,1);  
+        }
+
     }
 
     // Update is called once per frame
