@@ -16,4 +16,4 @@ MonoBehaviour:
   cardNumber: 0
   cardSprite: {fileID: 770139011336425058, guid: 9be2bdb66fc98284a8040f180a5b1af0, type: 3}
   cardBack: {fileID: 9115029279701039296, guid: 9be2bdb66fc98284a8040f180a5b1af0, type: 3}
-  backColor: {r: 0.52201253, g: 0, b: 0, a: 1}
+  backColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}

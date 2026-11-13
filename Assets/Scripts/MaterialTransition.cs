@@ -11,11 +11,14 @@ public class MaterialTransition : MonoBehaviour
     private readonly List<int> propertiesID = new List<int>();
     private Image image;
     private Material newMaterial;
+    public Material NewMaterial => newMaterial;
     private bool isSelected = false;
+    private bool prevISSelected = false;
     public bool IsSelected { get => isSelected; set => isSelected = value;}
     
     void Start()
     {
+        prevISSelected = IsSelected;
         propertiesID.Clear();
         image = GetComponent<Image>();
         newMaterial = new Material(image.material);
@@ -48,6 +51,7 @@ public class MaterialTransition : MonoBehaviour
         }
         yield return new WaitForSeconds(lerpSpeed);
         isSelected =  true;
+        //Debug.LogError("IsSelected: " + isSelected);
     }
     public IEnumerator UnselectMaterial()
     {
@@ -74,6 +78,14 @@ public class MaterialTransition : MonoBehaviour
 
     void Update()
     {
-        
+        bool currentIsSelected = IsSelected;
+        if (!prevISSelected == IsSelected)
+        {
+            Debug.LogError(
+                $"{gameObject.name} | " +
+                $"{newMaterial.name} (ID {newMaterial.GetInstanceID()}) | " +
+                $"{nameof(IsSelected)}: {prevISSelected} → {IsSelected}");
+        }
+        prevISSelected = currentIsSelected;
     }
 }

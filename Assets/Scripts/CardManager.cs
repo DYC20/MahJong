@@ -11,7 +11,8 @@ public class CardManager : MonoBehaviour
     [SerializeField] private List<Card_SO> availableCards = new List<Card_SO>();
     [SerializeField] private GameObject OutlineImage_A;
     [SerializeField] private GameObject OutlineImage_B;
-    [SerializeField] private ParticleSystem selectionPS;
+    [SerializeField] private ParticleSystem selectionPS_A;
+    [SerializeField] private ParticleSystem selectionPS_B;
     private Card_SO currentCard;
 
     private MaterialTransition materialTransition;
@@ -130,18 +131,23 @@ public class CardManager : MonoBehaviour
                 upperCanvasList.Add(canvas);
         }
     }
-
-    public CardManager SelectCard(bool isA)
+//called form InputManager
+    public (CardManager cardManager ,MaterialTransition materialTransition) SelectCard(bool isA, bool playFX)
     {
-        RectTransform rect = GetComponent<RectTransform>();
-        Vector3 pos = rect.TransformPoint(rect.rect.center);
-        selectionPS.Play();
+        if (playFX)
+        {
+            RectTransform rect = GetComponent<RectTransform>();
+            Vector3 pos = rect.TransformPoint(rect.rect.center);
+            if (isA)
+                selectionPS_A.Play();
+            if (!isA)
+                selectionPS_B.Play();
         
-        materialTransition = GetOutlineMaterial(isA);
-        materialTransition.StartCoroutine(materialTransition.SelectMaterial());
-        Debug.Log("Selected card");
-
-        return this;
+            materialTransition = GetOutlineMaterial(isA);
+            materialTransition.StartCoroutine(materialTransition.SelectMaterial());
+            Debug.Log("Selected card");
+        }
+        return (this, materialTransition);
     }
 
     private MaterialTransition GetOutlineMaterial(bool isA)
@@ -158,13 +164,17 @@ public class CardManager : MonoBehaviour
 
     public void UnselectCard()
     {
+        Debug.Log("Unselect card: " + gameObject.name);
         materialTransition.StartCoroutine(materialTransition.UnselectMaterial());
         materialTransition.IsSelected =  false;
     }
-
-    public void Match()
+//called from InputManager
+    public void Match(bool isA)
     {
-        selectionPS.Play();
+        if (isA)
+            selectionPS_A.Play();
+        if (!isA)
+            selectionPS_B.Play();
         Color cardColor = cardImage.color;
         cardColor.a = 0;
         cardImage.color = cardColor;
@@ -177,13 +187,11 @@ public class CardManager : MonoBehaviour
 
     private void OnDrawGizmos()
     {
-        if (RectTransformUtility.WorldToScreenPoint(MainCamera, MainCamera.transform.position) != null)
-        {
-              Vector2 cardPosition = RectTransformUtility.WorldToScreenPoint(MainCamera, MainCamera.transform.position);
-              Gizmos.color = Color.yellow;
-              Gizmos.DrawSphere(cardPosition,1);  
-        }
-
+        if (MainCamera == null)
+            return;
+        Vector2 cardPosition = RectTransformUtility.WorldToScreenPoint(MainCamera, MainCamera.transform.position);
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawSphere(cardPosition,1);  
     }
 
     // Update is called once per frame
