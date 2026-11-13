@@ -111,10 +111,12 @@ public class InputManager : MonoBehaviour
                         card_01 = card.SelectCard(true, true).cardManager;
                         mat_01 = card.SelectCard(true, false).materialTransition;
                         rect_01 =  card_01.GetComponent<RectTransform>();
+                        /*
                         Debug.LogError("if rect_01=null" + 
                                        $"{card_01.name} | " +
                                        $"{mat_01.NewMaterial.name} " +
                                        $"(ID {mat_01.NewMaterial.GetInstanceID()}) | ");
+                                       */
                         return;
                     }
                     else if  (card_02 == null)
@@ -122,10 +124,12 @@ public class InputManager : MonoBehaviour
                         card_02 = card.SelectCard(false, true).cardManager;
                         mat_02 = card.SelectCard(true, false).materialTransition;
                         rect_02 = card_02.GetComponent<RectTransform>();
+                        /*
                         Debug.LogError("if rect_02=null" + 
                                        $"{card_02.name} | " +
                                        $"{mat_02.NewMaterial.name} " +
                                        $"(ID {mat_02.NewMaterial.GetInstanceID()}) | ");
+                                       */
                         CheckCardsValues();
                     }
                 }

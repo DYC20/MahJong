@@ -29,7 +29,6 @@ public class CardManager : MonoBehaviour
     private Color startColor;
 
 
-
     private void Awake()
     {
         cardImage = GetComponent<Image>();
@@ -85,22 +84,36 @@ public class CardManager : MonoBehaviour
             //Debug.Log("Back color: " + cardImage.color);
         }
     }
-
-    private void FlipCard()
+//called from other CardManagers
+    public void FlipCard()
     {
         isFaceUp = !CheckIfCovered();
+        Debug.Log("is face up on flip: " + isFaceUp);
         AssignCard();
     }
 
     private bool CheckIfCovered()
     {
         Rect lowerRect = GetCardRect(GetComponent<RectTransform>(), holderCanvas);
+        List<CardManager> upperCanvasesCards = new List<CardManager>();
         CheckUpperCanvases();
         foreach (Canvas canvas in upperCanvasList)
         {
-            Rect upperRect = GetCardRect(canvas.GetComponent<RectTransform>(), canvas);
+            CardManager[] tempCard = canvas.GetComponentsInChildren<CardManager>(true);
+            foreach (CardManager card in tempCard)
+                upperCanvasesCards.Add(card);
+        }
+        for (int i = 0; upperCanvasesCards.Count > i; i++)
+        {
+            Debug.Log("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
+            Rect upperRect = GetCardRect(upperCanvasesCards[i].GetComponent<RectTransform>(), 
+                upperCanvasesCards[i].GetComponentInParent<Canvas>());
             if (lowerRect.Overlaps(upperRect))
-                return true;
+            {
+                Debug.LogWarning("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
+                 return true;
+            }
+               
         }
         return false;
     }
@@ -178,6 +191,35 @@ public class CardManager : MonoBehaviour
         Color cardColor = cardImage.color;
         cardColor.a = 0;
         cardImage.color = cardColor;
+        RectTransform rect = GetComponent<RectTransform>();
+        rect.localScale = Vector3.zero;
+        FlipLowerCanvasCards();
+    }
+
+    private void FlipLowerCanvasCards()
+    {
+        List<CardManager> cardsToFlip = new List<CardManager>();
+        List<Canvas> lowerCanvas = new List<Canvas>();
+        foreach (Canvas canvas in canvasManager.GetCanvases)
+        {
+            if (canvas.sortingOrder < holderCanvas.sortingOrder)
+            {
+                lowerCanvas.Add(canvas);
+                Debug.Log("Canvas Added: " + canvas.name);
+            }
+        }
+        for (int i = 0; i < lowerCanvas.Count; i++)
+        {
+            CardManager[] cards = lowerCanvas[i].GetComponentsInChildren<CardManager>(true);
+            foreach (CardManager card in cards)
+                cardsToFlip.Add(card);
+        }
+
+        for (int i = 0; i < cardsToFlip.Count; i++)
+        {
+            cardsToFlip[i].FlipCard();
+            Debug.Log("Flipped card in list: " + i);
+        }
     }
 
     public (Card_SO.CardNumber, Card_SO.CardType) GetCardValues()
