@@ -48,12 +48,12 @@ public class MaterialTransition : MonoBehaviour
                     float endValue = newMaterial.GetFloat(propertiesID[i])+1f;
                     newMaterial.SetFloat(propertiesID[i], Mathf.Lerp(startValue, endValue,
                         lerpSpeed));
+                    Debug.Log("material float value on select" + newMaterial.GetFloat(propertiesID[i]));
                     break;
                 case ShaderPropertyType.Color:
                     newMaterial.SetColor(propertiesID[i], propertiesColorsList[selectionIndex]);
                     break;
             }
-            Debug.Log("material float value on select" + newMaterial.GetFloat(propertiesID[i]));
         }
         yield return new WaitForSeconds(lerpSpeed);
         isSelected =  true;
@@ -87,7 +87,7 @@ public class MaterialTransition : MonoBehaviour
         bool currentIsSelected = IsSelected;
         if (!prevISSelected == IsSelected)
         {
-            Debug.LogError(
+            Debug.LogWarning(
                 $"{gameObject.name} | " +
                 $"{newMaterial.name} (ID {newMaterial.GetInstanceID()}) | " +
                 $"{nameof(IsSelected)}: {prevISSelected} → {IsSelected}");

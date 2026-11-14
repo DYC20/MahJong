@@ -8,6 +8,7 @@ using Random = System.Random;
 
 public class CardManager : MonoBehaviour
 {
+    private SelectionManeger selectionManeger;
     [SerializeField] private List<Card_SO> availableCards = new List<Card_SO>();
     //[SerializeField] private GameObject OutlineImage;
     [SerializeField] private ParticleSystem selectionPS;
@@ -26,6 +27,7 @@ public class CardManager : MonoBehaviour
     private CanvasManager canvasManager;
     private List<Canvas> upperCanvasList = new List<Canvas>();
     private Color startColor;
+    private SelectionPSManager selectionPSManager;
 
 
     private void Awake()
@@ -64,6 +66,8 @@ public class CardManager : MonoBehaviour
 
     private void Start()
     {
+        selectionManeger = SelectionManeger.instance;
+        selectionManeger.OnMatchFound += Match;
         getOutlineColor = GetComponentInChildren<GetOutlineColor>();
     }
 
@@ -150,7 +154,7 @@ public class CardManager : MonoBehaviour
         Vector3 pos = rect.TransformPoint(rect.rect.center);
         
         materialColor = getOutlineColor.GetSelectedColor(selectionIndex);
-        SelectionPSManager selectionPSManager = selectionPS.GetComponent<SelectionPSManager>();
+        selectionPSManager = selectionPS.GetComponent<SelectionPSManager>();
         selectionPSManager.AsignColor(materialColor);
         selectionPSManager.PlayFX();
 
@@ -177,16 +181,40 @@ public class CardManager : MonoBehaviour
         materialTransition.IsSelected =  false;
     }
 //called from InputManager
-    public void Match(bool isA)
+    private void Match(object sender, SelectionManeger.OnMatchFoundArg arg)
     {
-        selectionPS.Play();
+        bool isMatch = false;
+        for (int i = 0; i < arg.matchedCards.Count; i++)
+        {
+            CardManager currentCard = arg.matchedCards[i];
+            int currentCardID = currentCard.GetInstanceID();
+            if (currentCardID == this.GetInstanceID())
+            {
+                isMatch = true;
+                Debug.Log("Matched card index: " + i);
+                break;
+            }
+            else
+            {
+                isMatch = false;
+                Debug.Log("Unmatched card index: " + i);
+            }
+        }
+        if (isMatch)
+        {
+            selectionPSManager.PlayFX();
 
-        Color cardColor = cardImage.color;
-        cardColor.a = 0;
-        cardImage.color = cardColor;
-        RectTransform rect = GetComponent<RectTransform>();
-        rect.localScale = Vector3.zero;
-        FlipLowerCanvasCards();
+            Color cardColor = cardImage.color;
+            cardColor.a = 0;
+            cardImage.color = cardColor;
+            RectTransform rect = GetComponent<RectTransform>();
+            rect.localScale = Vector3.zero;
+            FlipLowerCanvasCards();
+        }
+        else
+        {
+            Debug.Log("Unmatched card");
+        }
     }
 
     private void FlipLowerCanvasCards()

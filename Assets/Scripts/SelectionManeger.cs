@@ -1,11 +1,25 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class SelectionManeger : MonoBehaviour
 {
+    public  static SelectionManeger instance;
     private List<CardManager> selectedCards;
     public List<CardManager> SelectedCards { get => selectedCards; set => selectedCards = value; }
     private bool first;
+    public event EventHandler<OnMatchFoundArg> OnMatchFound;
+
+    public class OnMatchFoundArg : EventArgs
+    {
+        public int matchAmount;
+        public List<CardManager> matchedCards;
+    }
+
+    private void Awake()
+    {
+        instance = this;
+    }
 
     public void PerformSelection()
     {
@@ -64,6 +78,13 @@ public class SelectionManeger : MonoBehaviour
             }
         }
         {
+            int amount =  selectedCards.Count;
+            OnMatchFound?.Invoke(this, new OnMatchFoundArg{matchAmount = amount,  matchedCards = selectedCards});
+            for (int j = 0; j < selectedCards.Count; j++)
+            {
+                selectedCards[j].UnselectCard();
+            }
+            selectedCards.Clear();
             Debug.LogWarning("MATCH");
         }
     }

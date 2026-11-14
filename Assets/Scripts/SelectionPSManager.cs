@@ -7,17 +7,19 @@ public class SelectionPSManager : MonoBehaviour
     private Color selectionColor;
     //[SerializeField] Image outlineRenderer;
     [SerializeField] private Material selectionPSMaterial;
+    private Material newMaterial;
     private ParticleSystem  selectionParticles;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         selectionColor = new Color(255, 255, 255, 255);
         selectionParticles = GetComponent<ParticleSystem>();
-        //selectionPSMaterial = new Material(selectionParticles.GetComponent<Renderer>().GetComponent<Material>());
+        selectionPSMaterial = new Material(selectionPSMaterial);
     }
 
     public void AsignColor(Color color)
     {
+        gameObject.GetComponent<Renderer>().material = selectionPSMaterial;
         selectionColor = color;
         selectionPSMaterial.SetColor("_Color", selectionColor);
     }

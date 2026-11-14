@@ -60,7 +60,7 @@ Material:
     - _UseAlpha: 0
     m_Colors:
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
-    - _Color: {r: 1.4260552, g: 7.8609514, b: 1.1935476, a: 0}
+    - _Color: {r: 1.1935476, g: 7.7973123, b: 7.8609514, a: 0}
     - _NoiseSpeed: {r: 1, g: 0, b: 0, a: 0}
     - _RadialShearStrength: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
