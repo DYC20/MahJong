@@ -36,7 +36,6 @@ public class SelectionManeger : MonoBehaviour
                     return;
                 }
             }
-            
         }
 
         Debug.Log("PerformSelection() lastIndex: "  + lastIndex);

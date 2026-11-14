@@ -187,6 +187,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MaterialTransition
   propertiesNames:
   - _Alpha
+  - _Color
   lerpSpeed: 1
   propertiesColorsList:
   - {r: 7.8609514, g: 7.203651, b: 1.1935476, a: 0}
@@ -401,4 +402,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 636a6ef59ee12854688f946fd68034a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SelectionPSColor
-  outlineRenderer: {fileID: 384015164938067224}
+  selectionPSMaterial: {fileID: 2100000, guid: 47a8351b12cdd994386f65ac406b98a2, type: 2}

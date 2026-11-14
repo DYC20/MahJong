@@ -50,7 +50,7 @@ public class MaterialTransition : MonoBehaviour
                         lerpSpeed));
                     break;
                 case ShaderPropertyType.Color:
-                    newMaterial.SetColor(propertiesID[i], propertiesColorsList[i]);
+                    newMaterial.SetColor(propertiesID[i], propertiesColorsList[selectionIndex]);
                     break;
             }
             Debug.Log("material float value on select" + newMaterial.GetFloat(propertiesID[i]));

@@ -18,7 +18,7 @@ public class GetOutlineColor : MonoBehaviour
     private void DuplicateAvailableColors()
     {
         List<Color> colorList = materialTransition.PropertiesColorsList;
-        for (int i = 0; i < colorList.Count; i++)
+        for (int i = 0; i < colorList.Count - 1; i++)
         {
             Color currentColor = colorList[i];
             materialColorsList.Add(currentColor);
@@ -34,6 +34,8 @@ public class GetOutlineColor : MonoBehaviour
             if (i == index)
             {
                 selectedColor = materialColorsList[i];
+                Debug.Log("FetSelectedColor Index: " + i);
+                Debug.Log("FetSelectedColor Color: " + selectedColor);
                 return selectedColor;
             }
         }
