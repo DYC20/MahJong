@@ -12,8 +12,25 @@ public class SelectionManeger : MonoBehaviour
 
     public class OnMatchFoundArg : EventArgs
     {
+        private int matchIndex = 0;
+        public int MatchIndex
+        {
+            get => FindMatchIndex();
+        }
         public int matchAmount;
         public List<CardManager> matchedCards;
+        public Card_SO.CardNumber cardNumber;
+        public Card_SO.CardType  cardType;
+        int matchNumber = 0;
+
+        private int FindMatchIndex()
+        {
+            for (int i = 0; i < matchNumber; i++)
+            {
+                matchIndex ++;
+            }
+            return matchIndex;
+        }
     }
 
     private void Awake()
@@ -79,7 +96,12 @@ public class SelectionManeger : MonoBehaviour
         }
         {
             int amount =  selectedCards.Count;
-            OnMatchFound?.Invoke(this, new OnMatchFoundArg{matchAmount = amount,  matchedCards = selectedCards});
+            Card_SO.CardNumber cardNumber = selectedCards[0].GetCardValues().Item1;
+            Card_SO.CardType cardType = selectedCards[0].GetCardValues().Item2;
+            OnMatchFound?.Invoke(this, new OnMatchFoundArg
+            {
+                matchAmount = amount,  matchedCards = selectedCards, cardNumber = cardNumber,  cardType = cardType
+            });
             for (int j = 0; j < selectedCards.Count; j++)
             {
                 selectedCards[j].UnselectCard();
