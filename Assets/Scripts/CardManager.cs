@@ -9,12 +9,11 @@ using Random = System.Random;
 public class CardManager : MonoBehaviour
 {
     [SerializeField] private List<Card_SO> availableCards = new List<Card_SO>();
-    [SerializeField] private GameObject OutlineImage_A;
-    [SerializeField] private GameObject OutlineImage_B;
-    [SerializeField] private ParticleSystem selectionPS_A;
-    [SerializeField] private ParticleSystem selectionPS_B;
+    //[SerializeField] private GameObject OutlineImage;
+    [SerializeField] private ParticleSystem selectionPS;
     private Card_SO currentCard;
-
+    private GetOutlineColor getOutlineColor;
+    Color materialColor = new Color();
     private MaterialTransition materialTransition;
     //private Material outlineMat;
     private Image cardImage;
@@ -47,7 +46,7 @@ public class CardManager : MonoBehaviour
         holderCanvas = GetComponentInParent<Canvas>();
         if (availableCards.Count == 0)
         {
-            Debug.LogError("No available cards assigned.", this);
+         //   Debug.LogError("No available cards assigned.", this);
             return;
         }
         int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
@@ -65,7 +64,7 @@ public class CardManager : MonoBehaviour
 
     private void Start()
     {
-
+        getOutlineColor = GetComponentInChildren<GetOutlineColor>();
     }
 
     private void AssignCard()
@@ -88,7 +87,7 @@ public class CardManager : MonoBehaviour
     public void FlipCard()
     {
         isFaceUp = !CheckIfCovered();
-        Debug.Log("is face up on flip: " + isFaceUp);
+        //Debug.Log("is face up on flip: " + isFaceUp);
         AssignCard();
     }
 
@@ -105,12 +104,12 @@ public class CardManager : MonoBehaviour
         }
         for (int i = 0; upperCanvasesCards.Count > i; i++)
         {
-            Debug.Log("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
+//            Debug.Log("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
             Rect upperRect = GetCardRect(upperCanvasesCards[i].GetComponent<RectTransform>(), 
                 upperCanvasesCards[i].GetComponentInParent<Canvas>());
             if (lowerRect.Overlaps(upperRect))
             {
-                Debug.LogWarning("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
+  //              Debug.LogWarning("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
                  return true;
             }
                
@@ -145,24 +144,20 @@ public class CardManager : MonoBehaviour
         }
     }
 //called form InputManager
-    public (CardManager cardManager ,MaterialTransition materialTransition) SelectCard(bool isA, bool playFX)
+    public void SelectCard(int selectionIndex)
     {
-        if (playFX)
-        {
-            RectTransform rect = GetComponent<RectTransform>();
-            Vector3 pos = rect.TransformPoint(rect.rect.center);
-            if (isA)
-                selectionPS_A.Play();
-            if (!isA)
-                selectionPS_B.Play();
+        RectTransform rect = GetComponent<RectTransform>();
+        Vector3 pos = rect.TransformPoint(rect.rect.center);
         
-            materialTransition = GetOutlineMaterial(isA);
-            materialTransition.StartCoroutine(materialTransition.SelectMaterial());
-            Debug.Log("Selected card");
-        }
-        return (this, materialTransition);
-    }
+        materialColor = getOutlineColor.GetSelectedColor(selectionIndex);
+        SelectionPSManager selectionPSManager = selectionPS.GetComponent<SelectionPSManager>();
+        selectionPSManager.AsignColor(materialColor);
+        selectionPSManager.PlayFX();
 
+        materialTransition.StartCoroutine(materialTransition.SelectMaterial(selectionIndex));
+        Debug.Log("Selected card");
+    }
+/*
     private MaterialTransition GetOutlineMaterial(bool isA)
     {
         if (isA)
@@ -174,7 +169,7 @@ public class CardManager : MonoBehaviour
             return OutlineImage_B.gameObject.GetComponent<MaterialTransition>();
         }
     }
-
+*/
     public void UnselectCard()
     {
         Debug.Log("Unselect card: " + gameObject.name);
@@ -184,10 +179,8 @@ public class CardManager : MonoBehaviour
 //called from InputManager
     public void Match(bool isA)
     {
-        if (isA)
-            selectionPS_A.Play();
-        if (!isA)
-            selectionPS_B.Play();
+        selectionPS.Play();
+
         Color cardColor = cardImage.color;
         cardColor.a = 0;
         cardImage.color = cardColor;

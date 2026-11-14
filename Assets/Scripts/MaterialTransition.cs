@@ -8,6 +8,9 @@ public class MaterialTransition : MonoBehaviour
 {
     [SerializeField] private List<string> propertiesNames = new List<string>();
     [SerializeField] private float lerpSpeed = 1.0f;
+    [ColorUsage(true, true)]
+    [SerializeField] private List<Color>  propertiesColorsList = new List<Color>();
+    public List<Color> PropertiesColorsList => propertiesColorsList;
     private readonly List<int> propertiesID = new List<int>();
     private Image image;
     private Material newMaterial;
@@ -30,7 +33,7 @@ public class MaterialTransition : MonoBehaviour
         }
     }
 
-    public IEnumerator SelectMaterial()
+    public IEnumerator SelectMaterial(int selectionIndex)
     {
         for (int i = 0; i < propertiesID.Count; i++)
         {
@@ -45,6 +48,9 @@ public class MaterialTransition : MonoBehaviour
                     float endValue = newMaterial.GetFloat(propertiesID[i])+1f;
                     newMaterial.SetFloat(propertiesID[i], Mathf.Lerp(startValue, endValue,
                         lerpSpeed));
+                    break;
+                case ShaderPropertyType.Color:
+                    newMaterial.SetColor(propertiesID[i], propertiesColorsList[i]);
                     break;
             }
             Debug.Log("material float value on select" + newMaterial.GetFloat(propertiesID[i]));

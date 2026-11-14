@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Shader Graphs_ImageGlow_SHA
+  m_Name: ImageGlow_MAT_PS__01
   m_Shader: {fileID: -6465566751694194690, guid: 12f5f5fd5fec7114d89f53c683e65cb8, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -49,6 +49,7 @@ Material:
     - _ColorMask: 15
     - _HasTex: 0
     - _NoiseScale: 0
+    - _SemiTrans: 0
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0
@@ -56,9 +57,10 @@ Material:
     - _StencilWriteMask: 255
     - _UIMaskSoftnessX: 1
     - _UIMaskSoftnessY: 1
+    - _UseAlpha: 0
     m_Colors:
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
-    - _Color: {r: 11.984314, g: 11.984314, b: 11.984314, a: 0}
+    - _Color: {r: 1.1935476, g: 7.7511907, b: 7.8609514, a: 0}
     - _NoiseSpeed: {r: 1, g: 0, b: 0, a: 0}
     - _RadialShearStrength: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []

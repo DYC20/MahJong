@@ -55,6 +55,7 @@ Material:
     - _ColorMask: 15
     - _HasTex: 1
     - _NoiseScale: 6
+    - _SemiTrans: 1
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0
@@ -62,9 +63,10 @@ Material:
     - _StencilWriteMask: 255
     - _UIMaskSoftnessX: 1
     - _UIMaskSoftnessY: 1
+    - _UseAlpha: 1
     m_Colors:
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
-    - _Color: {r: 7.972809, g: 8, b: 0, a: 0}
+    - _Color: {r: 7.8609514, g: 7.70133, b: 1.1935476, a: 0}
     - _NoiseSpeed: {r: 0.3, g: 0, b: 0, a: 0}
     - _Offset: {r: 0, g: 0.02, b: 0, a: 0}
     - _RadialShearStrength: {r: 0, g: 0, b: 0, a: 0}

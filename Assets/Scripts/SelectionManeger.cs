@@ -1,0 +1,82 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class SelectionManeger : MonoBehaviour
+{
+    private List<CardManager> selectedCards;
+    public List<CardManager> SelectedCards { get => selectedCards; set => selectedCards = value; }
+    private bool first;
+
+    public void PerformSelection()
+    {
+        int count = selectedCards.Count;
+        Debug.Log("PerformSelection() selectionCards: " + selectedCards.Count);
+        int lastIndex = count -1;
+        
+        if (count <= 1)
+        {
+            first = true;
+        }
+        else
+            first = false;
+
+        if (!first)
+        {
+            int lastID = selectedCards[lastIndex].gameObject.GetInstanceID();
+            for (int i = 0; i < lastIndex; i++)
+            {
+                int currentID =  selectedCards[i].gameObject.GetInstanceID();
+                if (currentID == lastID)
+                {
+                    selectedCards[lastIndex].UnselectCard();
+                    selectedCards.RemoveAt(lastIndex);
+                    selectedCards.RemoveAt(i);
+                    Debug.Log("PerformSelection() lastID: " + lastID);
+                    Debug.Log("PerformSelection() currentID: " + currentID);
+                    return;
+                }
+            }
+            
+        }
+
+        Debug.Log("PerformSelection() lastIndex: "  + lastIndex);
+        selectedCards[lastIndex].SelectCard(lastIndex);
+    }
+
+    public void CheckValues()
+    {
+        if (selectedCards.Count < 2)
+            return;
+        (Card_SO.CardNumber, Card_SO.CardType) firstCardValues = selectedCards[0].GetCardValues();
+        
+        for (int i = 0; i < selectedCards.Count; i++)
+        {
+            (Card_SO.CardNumber, Card_SO.CardType) currentCardValues = selectedCards[i].GetCardValues();
+            if (firstCardValues.Equals(currentCardValues))
+                continue;
+            if (!firstCardValues.Equals(currentCardValues))
+            {
+                for (int j = 0; j < selectedCards.Count; j++)
+                {
+                    selectedCards[j].UnselectCard();
+                }
+                selectedCards.Clear();
+                return;
+            }
+        }
+        {
+            Debug.LogWarning("MATCH");
+        }
+    }
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        selectedCards = new List<CardManager>();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
