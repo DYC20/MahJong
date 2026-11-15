@@ -11,7 +11,8 @@ public class GameManager : MonoBehaviour
     private int points;
     private int typeMatchMultiplier;
     private int numberMatchMultiplier;
-    private int lastMatchIndex = 1;
+    private int matchIndex;
+    private int lastMatchIndex;
     Card_SO.CardNumber lastMatchNumber = new Card_SO.CardNumber();
     Card_SO.CardType lastMatchType = new Card_SO.CardType();
     
@@ -23,6 +24,8 @@ public class GameManager : MonoBehaviour
 
     private void Inisialize()
     {
+        lastMatchNumber = Card_SO.CardNumber.N_A;
+        lastMatchType = Card_SO.CardType.N_A;
         points = 0;
         scoreText.text = points.ToString();
     }
@@ -37,24 +40,26 @@ public class GameManager : MonoBehaviour
     private void AddPoints(object sender, SelectionManeger.OnMatchFoundArg arg)
     {
         Card_SO.CardType currentType = arg.cardType;
-        if (currentType == lastMatchType && arg.MatchIndex != lastMatchIndex)
+        if (currentType == lastMatchType )
         {
             typeMatchMultiplier = typeMatchValue;
+            Debug.LogWarning("Type Combo: " + lastMatchType);
         }
         else typeMatchMultiplier = 1;
         
         Card_SO.CardNumber currentNumber = arg.cardNumber;
-        if (currentNumber == lastMatchNumber && arg.MatchIndex != lastMatchIndex)
+        if (currentNumber == lastMatchNumber)
         {
             numberMatchMultiplier = numberMatchValue;
+            Debug.LogWarning("Number Combo: " + lastMatchNumber);
         }
         else numberMatchMultiplier = 1;
         
-        points += arg.matchAmount * regularCardValue * numberMatchMultiplier * numberMatchMultiplier;
+        points += arg.cardsMatchedAmount * regularCardValue * numberMatchMultiplier * typeMatchMultiplier;
+        Debug.LogWarning("numberMatchMultiplier: " + numberMatchMultiplier + " typeMatchMultiplier: " + typeMatchMultiplier);
         scoreText.text = points.ToString();
         lastMatchNumber = currentNumber;
         lastMatchType = currentType;
-        lastMatchIndex = arg.MatchIndex;
     }
 
     // Update is called once per frame

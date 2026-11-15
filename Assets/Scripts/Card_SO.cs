@@ -17,7 +17,8 @@ public class Card_SO : ScriptableObject
         Clover,
         Diamond,
         Heart,
-        Spade
+        Spade,
+        N_A
     }
 
     public enum CardNumber
@@ -34,7 +35,8 @@ public class Card_SO : ScriptableObject
         ten,
         J,
         Q,
-        K
+        K,
+        N_A
     }
 /*
     public CardType GetRandomCardType()
