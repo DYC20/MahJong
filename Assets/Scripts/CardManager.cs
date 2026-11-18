@@ -61,7 +61,7 @@ public class CardManager : MonoBehaviour
             return;
         }
 
-        FlipCard(this, null);
+        FlipCard();
     }
 
     private void OnDisable()
@@ -77,7 +77,6 @@ public class CardManager : MonoBehaviour
     {
         selectionManeger = SelectionManeger.instance;
         selectionManeger.OnMatchFound += Match;
-        selectionManeger.OnMatchFound += FlipCard;
         getOutlineColor = GetComponentInChildren<GetOutlineColor>();
     }
 
@@ -111,7 +110,7 @@ public class CardManager : MonoBehaviour
         Debug.Log("Re-Assign card: " + gameObject.name);
     }
 
-    private void FlipCard(object sender, SelectionManeger.OnMatchFoundArg arg)
+    private void FlipCard()
     {
         isFaceUp = !CheckIfCovered();
         //Debug.Log("is face up on flip: " + isFaceUp);
@@ -232,10 +231,12 @@ public class CardManager : MonoBehaviour
         {
             Debug.Log("Unmatched card");
         }
+
+        FlipLowerCanvasCards();
     }
     
 
-    /*
+    
     private void FlipLowerCanvasCards()
     {
         List<CardManager> cardsToFlip = new List<CardManager>();
@@ -252,7 +253,8 @@ public class CardManager : MonoBehaviour
         {
             CardManager[] cards = lowerCanvas[i].GetComponentsInChildren<CardManager>(true);
             foreach (CardManager card in cards)
-                cardsToFlip.Add(card);
+                if (!card.IsFaceUp)
+                    cardsToFlip.Add(card);
         }
 
         for (int i = 0; i < cardsToFlip.Count; i++)
@@ -261,7 +263,7 @@ public class CardManager : MonoBehaviour
             Debug.Log("Flipped card in list: " + i);
         }
     }
-*/
+
     public (Card_SO.CardNumber, Card_SO.CardType) GetCardValues()
     {
         return (currentCard.GetCardNumber(),currentCard.GetCardType());
