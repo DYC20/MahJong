@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
@@ -17,6 +18,7 @@ public class CardManager : MonoBehaviour
     Color materialColor = new Color();
     private MaterialTransition materialTransition;
     //private Material outlineMat;
+    private RectTransform rect;
     private Image cardImage;
     private Sprite backCardSprite;
     private Color backColor;
@@ -40,44 +42,59 @@ public class CardManager : MonoBehaviour
         materialTransition = GetComponentInChildren<MaterialTransition>();
         startColor = cardImage.color;
         gameObject.SetActive(false);
+        rect = GetComponent<RectTransform>();
     }
 
     private void OnEnable()
     {
         canvasManager = CanvasManager.instance;
         holderCanvas = GetComponentInParent<Canvas>();
+        
+        Color cardColor = cardImage.color;
+        cardColor.a = 1;
+        cardImage.color = cardColor;
+        rect.localScale = Vector3.one;
+        
         if (availableCards.Count == 0)
         {
          //   Debug.LogError("No available cards assigned.", this);
             return;
         }
-        int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
-        currentCard = availableCards[randomCardIndex];
-        backCardSprite = currentCard.GetBackSprite();
-        backColor = currentCard.GetBackColor();
-        FlipCard();
+
+        FlipCard(this, null);
     }
 
     private void OnDisable()
     {
-        if (cardImage != null)
-            cardImage.sprite = null;
+        Color cardColor = cardImage.color;
+        cardColor.a = 0;
+        cardImage.color = cardColor;
+        
+        rect.localScale = Vector3.zero;
     }
 
     private void Start()
     {
         selectionManeger = SelectionManeger.instance;
         selectionManeger.OnMatchFound += Match;
+        selectionManeger.OnMatchFound += FlipCard;
         getOutlineColor = GetComponentInChildren<GetOutlineColor>();
     }
 
     private void AssignCard()
     {
+        int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
+        currentCard = availableCards[randomCardIndex];
+        backCardSprite = currentCard.GetBackSprite();
+        backColor = currentCard.GetBackColor();
+        
         cardImage = gameObject.GetComponent<Image>();
+        
         if (isFaceUp)
         {
             cardImage.sprite = currentCard.GetCardSprite();
             cardImage.color = startColor;
+            Debug.Log("isFaceUp: " + gameObject.name);
         }
 
         if (!isFaceUp)
@@ -87,8 +104,14 @@ public class CardManager : MonoBehaviour
             //Debug.Log("Back color: " + cardImage.color);
         }
     }
-//called from other CardManagers
-    public void FlipCard()
+//Called from ReShuffleCard
+    public void ReAssignCard()
+    {
+        AssignCard();
+        Debug.Log("Re-Assign card: " + gameObject.name);
+    }
+
+    private void FlipCard(object sender, SelectionManeger.OnMatchFoundArg arg)
     {
         isFaceUp = !CheckIfCovered();
         //Debug.Log("is face up on flip: " + isFaceUp);
@@ -203,20 +226,16 @@ public class CardManager : MonoBehaviour
         if (isMatch)
         {
             selectionPSManager.PlayFX();
-
-            Color cardColor = cardImage.color;
-            cardColor.a = 0;
-            cardImage.color = cardColor;
-            RectTransform rect = GetComponent<RectTransform>();
-            rect.localScale = Vector3.zero;
-            FlipLowerCanvasCards();
+            OnDisable();
         }
         else
         {
             Debug.Log("Unmatched card");
         }
     }
+    
 
+    /*
     private void FlipLowerCanvasCards()
     {
         List<CardManager> cardsToFlip = new List<CardManager>();
@@ -242,7 +261,7 @@ public class CardManager : MonoBehaviour
             Debug.Log("Flipped card in list: " + i);
         }
     }
-
+*/
     public (Card_SO.CardNumber, Card_SO.CardType) GetCardValues()
     {
         return (currentCard.GetCardNumber(),currentCard.GetCardType());

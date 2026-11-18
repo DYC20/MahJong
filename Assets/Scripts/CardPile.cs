@@ -19,6 +19,9 @@ public class CardPile : MonoBehaviour
     private Vector2 gridSize;
     private Vector2 gridPosition;
     private CardsPool  cardsPool;
+    private CardManager[] cardsInPile;
+    private CardManager card;
+    private List<CardManager> faceUpCards = new List<CardManager>();
 
     private enum CardsAmount
     {
@@ -65,7 +68,7 @@ public class CardPile : MonoBehaviour
         if (cardsInPlay <= 0) return;
         cardsPool = CardsPool.instance;
         CreateGrid();
-        CardManager[] cards = GetComponentsInChildren<CardManager>(true);
+        cardsInPile = GetComponentsInChildren<CardManager>(true);
 
         int side = Mathf.FloorToInt(Mathf.Sqrt(cardsInPlay));
         RectTransform prefabRect = cardsPool.cardPrefab.GetComponent<RectTransform>();
@@ -77,7 +80,8 @@ public class CardPile : MonoBehaviour
             int row = index / side;
             int column = index % side;
             //RectTransform card = Instantiate(cardPrefab, transform, false).GetComponent<RectTransform>();
-            CardManager card = cards[index];
+            card = cardsInPile[index];
+                
             RectTransform cardRect = card.GetComponent<RectTransform>();
 
             cardRect.anchorMin = cardRect.anchorMax = new Vector2(0.5f, 0.5f);
@@ -88,6 +92,19 @@ public class CardPile : MonoBehaviour
                 gridPosition.y - (row + 1f - cardRect.pivot.y) * (cardHeight + padding),
                 0f);
         }
+    }
+
+    public List<CardManager> CheckFaceUpCards()
+    {
+        for (int index = 0; index < cardsInPlay; index++)
+        {
+            card = cardsInPile[index];
+            if (card.IsFaceUp)
+            {
+                faceUpCards.Add(card);
+            }
+        }
+        return faceUpCards;
     }
 
     /*public void RemoveCards(CardManager card_01, CardManager card_02)
