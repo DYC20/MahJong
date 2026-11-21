@@ -15,11 +15,28 @@ public class GameManager : MonoBehaviour
     private int lastMatchIndex;
     Card_SO.CardNumber lastMatchNumber = new Card_SO.CardNumber();
     Card_SO.CardType lastMatchType = new Card_SO.CardType();
+    BalanceState state = new BalanceState();
+    
+    private enum BalanceState
+    {
+        hasDebt,
+        hasCredit,
+        balanced
+    }
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
+        SingletonCheck();
+    }
+    private void SingletonCheck()
+    {
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+        }
         instance = this;
+        DontDestroyOnLoad(gameObject);
     }
 
     private void Inisialize()
@@ -62,9 +79,25 @@ public class GameManager : MonoBehaviour
         lastMatchType = currentType;
     }
 
+    public void SubtractPoints(int amount)
+    {
+        points -= amount;
+        if (points < 0)
+            state = BalanceState.hasDebt;
+        if (points > 0)
+            state = BalanceState.hasCredit;
+        if (points == 0)
+            state = BalanceState.balanced;
+    }
+    
+    
+
     // Update is called once per frame
     void Update()
     {
-        
+        if (state == BalanceState.hasDebt)
+        {
+            points -= regularCardValue/4;
+        }
     }
 }

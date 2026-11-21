@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 
 public class InputManager : MonoBehaviour
 {
+    public static InputManager instance;
     [SerializeField] private SelectionManeger selectionManeger;
     private TouchInputSystem touchInputSystem;
     private Vector2 firstTouchPosition;
@@ -20,10 +21,22 @@ public class InputManager : MonoBehaviour
 
     private void Awake()
     {
+        SingletonCheck();
         touchInputSystem = new TouchInputSystem();
         canvasManager = CanvasManager.instance;
         if (canvasManager == null)
             Debug.LogError($"{nameof(canvasManager)} is null");
+    }
+
+    private void SingletonCheck()
+    {
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+        }
+
+        instance = this;
+        DontDestroyOnLoad(gameObject);
     }
 
     private void OnEnable()

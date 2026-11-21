@@ -5,35 +5,35 @@ using UnityEngine;
 public class SelectionManeger : MonoBehaviour
 {
     public  static SelectionManeger instance;
+    private List<int> availableIndex = new List<int>();
+    private readonly Dictionary<CardManager, int> selectionIndices = new Dictionary<CardManager, int>();
+    private int nextSelectionIndex;
     private List<CardManager> selectedCards;
     public List<CardManager> SelectedCards { get => selectedCards; set => selectedCards = value; }
     private bool first;
     public event EventHandler<OnMatchFoundArg> OnMatchFound;
 
     public class OnMatchFoundArg : EventArgs
-    {/*
-        private int matchIndex = 0;
-        public int MatchIndex
-        {
-            get => IncrementMatchIndex();
-        }*/
+    {
         public int cardsMatchedAmount;
         public List<CardManager> matchedCards;
         public Card_SO.CardNumber cardNumber;
         public Card_SO.CardType  cardType;
-      //  int matchNumber = 0;
-/*
-        private int IncrementMatchIndex()
-        {
-            matchIndex ++;
-            Debug.LogWarning("MatchIndex: " + matchIndex);
-            return matchIndex;
-        }*/
     }
 
     private void Awake()
     {
+        SingletonCheck();
+    }
+    private void SingletonCheck()
+    {
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+        }
+
         instance = this;
+        DontDestroyOnLoad(gameObject);
     }
 
     public void PerformSelection()
@@ -41,7 +41,36 @@ public class SelectionManeger : MonoBehaviour
         int count = selectedCards.Count;
         Debug.Log("PerformSelection() selectionCards: " + selectedCards.Count);
         int lastIndex = count -1;
+        CardManager card =  selectedCards[lastIndex];
+
+        if (selectionIndices.TryGetValue(card, out int preIndex))
+        {
+            selectedCards.RemoveAt(lastIndex);
+            selectedCards.Remove(card);
+            selectionIndices.Remove(card);
+            
+            availableIndex.Add(preIndex);
+            availableIndex.Sort();
+            
+            card.UnselectCard();
+            return;
+        }
+
+        int selectionIndex;
+        if (availableIndex.Count > 0)
+        {
+            selectionIndex = availableIndex[0];
+            availableIndex.RemoveAt(0);
+        }
+
+        else
+        {
+            selectionIndex = nextSelectionIndex++;
+        }
         
+        selectionIndices.Add(card, selectionIndex);
+        card.SelectCard(selectionIndex);
+        /*
         if (count <= 1)
         {
             first = true;
@@ -60,15 +89,18 @@ public class SelectionManeger : MonoBehaviour
                     selectedCards[lastIndex].UnselectCard();
                     selectedCards.RemoveAt(lastIndex);
                     selectedCards.RemoveAt(i);
-                    Debug.Log("PerformSelection() lastID: " + lastID);
-                    Debug.Log("PerformSelection() currentID: " + currentID);
+                    lastIndex --;
+                    Debug.Log("Unselect lastID: " + lastID);
+                    Debug.Log("unselect currentID: " + currentID);
+                    Debug.Log("Unselect lastIndex: "  + lastIndex);
+                    Debug.Log("selected cards count: " + selectedCards.Count);
                     return;
                 }
             }
         }
-
         Debug.Log("PerformSelection() lastIndex: "  + lastIndex);
         selectedCards[lastIndex].SelectCard(lastIndex);
+        */
     }
 
     public void CheckValues()
@@ -89,6 +121,9 @@ public class SelectionManeger : MonoBehaviour
                     selectedCards[j].UnselectCard();
                 }
                 selectedCards.Clear();
+                selectionIndices.Clear();
+                availableIndex.Clear();
+                nextSelectionIndex = 0;
                 return;
             }
         }
@@ -105,6 +140,9 @@ public class SelectionManeger : MonoBehaviour
                 selectedCards[j].UnselectCard();
             }
             selectedCards.Clear();
+            selectionIndices.Clear();
+            availableIndex.Clear();
+            nextSelectionIndex = 0;
             Debug.LogWarning("MATCH");
         }
     }

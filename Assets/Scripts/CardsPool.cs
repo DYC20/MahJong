@@ -12,7 +12,17 @@ public class CardsPool : MonoBehaviour
 
     void Awake()
     {
+        SingletonCheck();
+    }
+    private void SingletonCheck()
+    {
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+        }
+
         instance = this;
+        DontDestroyOnLoad(gameObject);
     }
     private void OnDisable()
     {

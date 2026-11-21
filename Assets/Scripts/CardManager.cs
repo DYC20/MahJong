@@ -169,7 +169,7 @@ public class CardManager : MonoBehaviour
                 upperCanvasList.Add(canvas);
         }
     }
-//called form InputManager
+//called form SelectionManager
     public void SelectCard(int selectionIndex)
     {
         RectTransform rect = GetComponent<RectTransform>();
