@@ -9,10 +9,12 @@ using Random = UnityEngine.Random;
 public class CardPile : MonoBehaviour
 {
     //[SerializeField] private GameObject cardPrefab;
+    [SerializeField] private GameObject _cardPrefab;
     [SerializeField] private CardsAmount cardsAmount;
     [SerializeField] private int numberOfCards;
     [SerializeField] private int2 randomNumberOfCards;
     [SerializeField] private float padding;
+    [SerializeField] private bool previewGrid;
     private int cardsInPlay;
     public int CardsInPlay  { get { return cardsInPlay; } }
     bool isRandom;
@@ -54,7 +56,10 @@ public class CardPile : MonoBehaviour
 
     private void CreateGrid()
     {
-        RectTransform cardRect = cardsPool.cardPrefab.GetComponent<RectTransform>();
+        RectTransform cardRect;
+        if (cardsPool != null)
+            cardRect = cardsPool.cardPrefab.GetComponent<RectTransform>();
+        else cardRect = _cardPrefab.GetComponent<RectTransform>();
         float cardWidth = cardRect.rect.width * Mathf.Abs(cardRect.localScale.x);
         float cardHeight = cardRect.rect.height * Mathf.Abs(cardRect.localScale.y);
         int columns = Mathf.FloorToInt(Mathf.Sqrt(cardsInPlay));
@@ -96,6 +101,7 @@ public class CardPile : MonoBehaviour
 
     public List<CardManager> CheckFaceUpCards()
     {
+        faceUpCards.Clear();
         for (int index = 0; index < cardsInPlay; index++)
         {
             card = cardsInPile[index];
@@ -104,6 +110,7 @@ public class CardPile : MonoBehaviour
                 faceUpCards.Add(card);
             }
         }
+        Debug.Log("card pile face up list: " + faceUpCards.Count);
         return faceUpCards;
     }
 
@@ -114,8 +121,15 @@ public class CardPile : MonoBehaviour
 
     void OnDrawGizmos()
     {
+        if (!Application.isPlaying && previewGrid)
+        {
+            Awake();
+            CreateGrid();
+        }
+        
         Gizmos.color = Color.red;
         Gizmos.matrix = transform.localToWorldMatrix;
         Gizmos.DrawWireCube(Vector3.zero, new Vector3(gridSize.x, gridSize.y, 0f));
+        //Debug.Log("gridSize:" + gridSize);
     }
 }

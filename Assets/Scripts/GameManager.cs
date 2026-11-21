@@ -44,6 +44,7 @@ public class GameManager : MonoBehaviour
         lastMatchNumber = Card_SO.CardNumber.N_A;
         lastMatchType = Card_SO.CardType.N_A;
         points = 0;
+        state = BalanceState.balanced;
         scoreText.text = points.ToString();
     }
     
@@ -73,7 +74,8 @@ public class GameManager : MonoBehaviour
         else numberMatchMultiplier = 1;
         
         points += arg.cardsMatchedAmount * regularCardValue * numberMatchMultiplier * typeMatchMultiplier;
-        Debug.LogWarning("numberMatchMultiplier: " + numberMatchMultiplier + " typeMatchMultiplier: " + typeMatchMultiplier);
+        Debug.LogWarning("numberMatchMultiplier: " + numberMatchMultiplier + " typeMatchMultiplier: " + typeMatchMultiplier
+        + " regularCardValue: " + regularCardValue  + " cardsMatchedAmount: " + arg.cardsMatchedAmount + " state: " + state);
         scoreText.text = points.ToString();
         lastMatchNumber = currentNumber;
         lastMatchType = currentType;

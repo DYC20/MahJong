@@ -23,6 +23,22 @@ public class CanvasManager : MonoBehaviour
         }
     }
 
+    public List<CardManager> AllFaceUpCards()
+    {
+        List<CardManager> faceUpCards = new List<CardManager>();
+        for (int i = 0; i < canvasesList.Count; i++)
+        {
+            List<CardManager> currentList;
+            currentList = canvasesList[i].GetComponentInChildren<CardPile>().CheckFaceUpCards();
+            for (int j = 0; j < currentList.Count; j++)
+            {
+                faceUpCards.Add(currentList[j]);
+            }
+        }
+        Debug.Log("faceUpCards count: " + faceUpCards.Count);
+        return faceUpCards;
+    }
+
     private void SingletonCheck()
     {
         if (instance != null && instance != this)

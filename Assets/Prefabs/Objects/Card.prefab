@@ -92,8 +92,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardManager
   availableCards:
   - {fileID: 11400000, guid: fa90fb5071e2a79438dedf3a82bfd298, type: 2}
+  - {fileID: 11400000, guid: cec279ab4d3e8814fa95bcc006c4f70d, type: 2}
+  - {fileID: 11400000, guid: 0fcb35b57158b2945b85264944d744e9, type: 2}
+  - {fileID: 11400000, guid: 568a084bb63afb54fb4258d4abc14a8f, type: 2}
+  - {fileID: 11400000, guid: f51c3275ec6d4044d83cc8c82165697a, type: 2}
+  - {fileID: 11400000, guid: 28eededbb439b0e47b766f2b21a236ba, type: 2}
+  - {fileID: 11400000, guid: ec8ddfd676056064793c10ee90316eb8, type: 2}
+  - {fileID: 11400000, guid: 4af2bc2f6c7bec24b9cde1eca2c23fa9, type: 2}
+  - {fileID: 11400000, guid: 8bb38e8a7583c484a849492d4d7cc184, type: 2}
+  - {fileID: 11400000, guid: 48bd0918fa591314b8e82e65fbcb8859, type: 2}
+  - {fileID: 11400000, guid: 9cc0134839538504faf4b05baaab6040, type: 2}
+  - {fileID: 11400000, guid: 8a36113a1c2c19c4cb8f267ca1818cdb, type: 2}
   - {fileID: 11400000, guid: 6ca83e897d9ceed40baabd44e5a8eb02, type: 2}
   - {fileID: 11400000, guid: 0fe77d1b6bab42e469c06870a089e96d, type: 2}
+  - {fileID: 11400000, guid: 83ffe2708690b544cb97b225605a8855, type: 2}
+  - {fileID: 11400000, guid: 85a35693233a3ae44b70cff1f2ba0eb9, type: 2}
+  - {fileID: 11400000, guid: b0354c73f0651d54ba4fb570a64282c8, type: 2}
+  - {fileID: 11400000, guid: be44923dae8e5984da540d3be9209ccd, type: 2}
+  - {fileID: 11400000, guid: 27127846303a2df4fb25fb65e6f99ff8, type: 2}
+  - {fileID: 11400000, guid: e881605ace2733445a8acd77434a6f64, type: 2}
+  - {fileID: 11400000, guid: d674f456099209a46b74cab0bf715c57, type: 2}
+  - {fileID: 11400000, guid: d1eb70ef540ed824abd7bf27ce98d2ce, type: 2}
+  - {fileID: 11400000, guid: 1be1593e632862347bce1a5db47e9a82, type: 2}
+  - {fileID: 11400000, guid: dca22262a9b93ad4f8ae782ebda7238a, type: 2}
+  - {fileID: 11400000, guid: d779ca1d870ae214c87fe35d8e2bd024, type: 2}
   - {fileID: 11400000, guid: 4ea6cc0b82794f44aa7ba8354f5989ca, type: 2}
   selectionPS: {fileID: 4405635233887732648}
   isFaceUp: 0

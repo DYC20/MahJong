@@ -11,13 +11,11 @@ public class CardManager : MonoBehaviour
 {
     private SelectionManeger selectionManeger;
     [SerializeField] private List<Card_SO> availableCards = new List<Card_SO>();
-    //[SerializeField] private GameObject OutlineImage;
     [SerializeField] private ParticleSystem selectionPS;
     private Card_SO currentCard;
     private GetOutlineColor getOutlineColor;
     Color materialColor = new Color();
     private MaterialTransition materialTransition;
-    //private Material outlineMat;
     private RectTransform rect;
     private Image cardImage;
     private Sprite backCardSprite;
@@ -38,7 +36,6 @@ public class CardManager : MonoBehaviour
         MainCamera = Camera.main;
         canvasManager = CanvasManager.instance;
         holderCanvas = GetComponentInParent<Canvas>();
-        //outlineMat = OutlineImage.GetComponent<Renderer>().material;
         materialTransition = GetComponentInChildren<MaterialTransition>();
         startColor = cardImage.color;
         gameObject.SetActive(false);
@@ -79,11 +76,10 @@ public class CardManager : MonoBehaviour
         selectionManeger.OnMatchFound += Match;
         getOutlineColor = GetComponentInChildren<GetOutlineColor>();
     }
-
-    private void AssignCard()
+// Called from Taki_Powerup
+    public void AssignCard(Card_SO cardSO)
     {
-        int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
-        currentCard = availableCards[randomCardIndex];
+        currentCard = cardSO;
         backCardSprite = currentCard.GetBackSprite();
         backColor = currentCard.GetBackColor();
         
@@ -106,7 +102,8 @@ public class CardManager : MonoBehaviour
 //Called from ReShuffleCard
     public void ReAssignCard()
     {
-        AssignCard();
+        int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
+        AssignCard(availableCards[randomCardIndex]);
         Debug.Log("Re-Assign card: " + gameObject.name);
     }
 
@@ -114,7 +111,8 @@ public class CardManager : MonoBehaviour
     {
         isFaceUp = !CheckIfCovered();
         //Debug.Log("is face up on flip: " + isFaceUp);
-        AssignCard();
+        int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
+        AssignCard(availableCards[randomCardIndex]);
     }
 
     private bool CheckIfCovered()
@@ -183,19 +181,7 @@ public class CardManager : MonoBehaviour
         materialTransition.StartCoroutine(materialTransition.SelectMaterial(selectionIndex));
         Debug.Log("Selected card");
     }
-/*
-    private MaterialTransition GetOutlineMaterial(bool isA)
-    {
-        if (isA)
-        {
-            return OutlineImage_A.gameObject.GetComponent<MaterialTransition>();
-        }
-        else
-        {
-            return OutlineImage_B.gameObject.GetComponent<MaterialTransition>();
-        }
-    }
-*/
+
     public void UnselectCard()
     {
         Debug.Log("Unselect card: " + gameObject.name);

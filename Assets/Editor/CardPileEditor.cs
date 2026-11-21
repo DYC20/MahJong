@@ -14,7 +14,12 @@ public class CardPileEditor : Editor
         
         SerializedProperty padding = serializedObject.FindProperty("padding");
         EditorGUILayout.PropertyField(padding);
-
+        
+        SerializedProperty _cardPrefab = serializedObject.FindProperty("_cardPrefab");
+        EditorGUILayout.PropertyField(_cardPrefab);
+        
+        SerializedProperty previewGrid = serializedObject.FindProperty("previewGrid");
+        EditorGUILayout.PropertyField(previewGrid);
         
         bool isRandom = cardsAmount.enumValueIndex == 0;
 

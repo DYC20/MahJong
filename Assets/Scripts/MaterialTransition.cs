@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -18,6 +19,7 @@ public class MaterialTransition : MonoBehaviour
     private bool isSelected = false;
     private bool prevISSelected = false;
     public bool IsSelected { get => isSelected; set => isSelected = value;}
+    public event Action FinishedSelection;
     
     void Start()
     {
@@ -57,6 +59,7 @@ public class MaterialTransition : MonoBehaviour
         }
         yield return new WaitForSeconds(lerpSpeed);
         isSelected =  true;
+        FinishedSelection?.Invoke();
         //Debug.LogError("IsSelected: " + isSelected);
     }
     public IEnumerator UnselectMaterial()
@@ -76,7 +79,7 @@ public class MaterialTransition : MonoBehaviour
                         lerpSpeed));
                     break;
             }
-            Debug.Log("material float value on deselect" + newMaterial.GetFloat(propertiesID[i]));
+//            Debug.Log("material float value on deselect" + newMaterial.GetFloat(propertiesID[i]));
         }
         yield return new WaitForSeconds(lerpSpeed);
     }

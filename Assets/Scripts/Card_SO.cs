@@ -18,6 +18,7 @@ public class Card_SO : ScriptableObject
         Diamond,
         Heart,
         Spade,
+        Taki,
         N_A
     }
 
@@ -36,6 +37,7 @@ public class Card_SO : ScriptableObject
         J,
         Q,
         K,
+        T,
         N_A
     }
 /*

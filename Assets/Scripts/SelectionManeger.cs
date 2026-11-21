@@ -11,6 +11,10 @@ public class SelectionManeger : MonoBehaviour
     private List<CardManager> selectedCards;
     public List<CardManager> SelectedCards { get => selectedCards; set => selectedCards = value; }
     private bool first;
+    private int selectedIndex = 0;
+    //public int SelectedIndex { get => selectedIndex; set => selectedIndex = value; }
+    private bool finishedSelection;
+    public bool FinishedSelection  { get => finishedSelection; set => finishedSelection = value; }
     public event EventHandler<OnMatchFoundArg> OnMatchFound;
 
     public class OnMatchFoundArg : EventArgs
@@ -70,37 +74,7 @@ public class SelectionManeger : MonoBehaviour
         
         selectionIndices.Add(card, selectionIndex);
         card.SelectCard(selectionIndex);
-        /*
-        if (count <= 1)
-        {
-            first = true;
-        }
-        else
-            first = false;
-
-        if (!first)
-        {
-            int lastID = selectedCards[lastIndex].gameObject.GetInstanceID();
-            for (int i = 0; i < lastIndex; i++)
-            {
-                int currentID =  selectedCards[i].gameObject.GetInstanceID();
-                if (currentID == lastID)
-                {
-                    selectedCards[lastIndex].UnselectCard();
-                    selectedCards.RemoveAt(lastIndex);
-                    selectedCards.RemoveAt(i);
-                    lastIndex --;
-                    Debug.Log("Unselect lastID: " + lastID);
-                    Debug.Log("unselect currentID: " + currentID);
-                    Debug.Log("Unselect lastIndex: "  + lastIndex);
-                    Debug.Log("selected cards count: " + selectedCards.Count);
-                    return;
-                }
-            }
-        }
-        Debug.Log("PerformSelection() lastIndex: "  + lastIndex);
-        selectedCards[lastIndex].SelectCard(lastIndex);
-        */
+        card.GetComponentInChildren<MaterialTransition>().FinishedSelection += CountSelected;
     }
 
     public void CheckValues()
@@ -146,10 +120,21 @@ public class SelectionManeger : MonoBehaviour
             Debug.LogWarning("MATCH");
         }
     }
+
+    private void CountSelected()
+    {
+        selectedIndex++;
+        if (selectedIndex >= selectedCards.Count)
+        {
+            finishedSelection = true;
+            selectedIndex = 0;
+        }
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         selectedCards = new List<CardManager>();
+        
     }
 
     // Update is called once per frame
