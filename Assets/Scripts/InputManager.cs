@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEditor.DeviceSimulation;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using DG.Tweening;
 
 public class InputManager : MonoBehaviour
 {
@@ -22,6 +23,7 @@ public class InputManager : MonoBehaviour
     private void Awake()
     {
         SingletonCheck();
+        DOTween.Init();
         touchInputSystem = new TouchInputSystem();
         canvasManager = CanvasManager.instance;
         if (canvasManager == null)

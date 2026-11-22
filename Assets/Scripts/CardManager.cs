@@ -188,7 +188,6 @@ public class CardManager : MonoBehaviour
         materialTransition.StartCoroutine(materialTransition.UnselectMaterial());
         materialTransition.IsSelected =  false;
     }
-//called from InputManager
     private void Match(object sender, SelectionManeger.OnMatchFoundArg arg)
     {
         bool isMatch = false;

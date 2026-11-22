@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -109,6 +110,7 @@ public class SelectionManeger : MonoBehaviour
             {
                 cardsMatchedAmount = amount,  matchedCards = selectedCards, cardNumber = cardNumber,  cardType = cardType
             });
+            
             for (int j = 0; j < selectedCards.Count; j++)
             {
                 selectedCards[j].UnselectCard();
