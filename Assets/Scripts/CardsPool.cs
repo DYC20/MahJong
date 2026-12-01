@@ -5,6 +5,8 @@ public class CardsPool : MonoBehaviour
 {
     public static CardsPool instance;
     [SerializeField] public GameObject cardPrefab;
+    [SerializeField] private List<Card_SO> availableCardsPool = new List<Card_SO>();
+    public List<Card_SO> AvailableCardsPool { get => availableCardsPool; set => availableCardsPool = value; }
     private int poolSize;
     private CanvasManager  canvasManager;
     private List<Canvas> canvases = new List<Canvas>();
@@ -13,11 +15,13 @@ public class CardsPool : MonoBehaviour
     void Awake()
     {
         SingletonCheck();
+        
     }
     private void SingletonCheck()
     {
         if (instance != null && instance != this)
         {
+            instance.availableCardsPool = AvailableCardsPool; // should refresh the cards pool veraiety according to each level
             Destroy(gameObject);
         }
 
@@ -56,8 +60,14 @@ public class CardsPool : MonoBehaviour
             }
             cardPile.PopulateGrid();
         }
+
         foreach (GameObject card in cardsInPool)
+        {
+            CardManager cardManager = card.GetComponent<CardManager>();
+            cardManager.AvailableCards = availableCardsPool;
             card.SetActive(true);
+        }
+            
     }
 
     private void InstantiateCards()
@@ -66,7 +76,10 @@ public class CardsPool : MonoBehaviour
         {
             GameObject card = Instantiate(cardPrefab, transform);
             cardsInPool.Add(card);
+            CardManager cardManager = card.GetComponent<CardManager>();
+            cardManager.AvailableCards = availableCardsPool;
         }
+        Debug.Log("CardsPool Instantiated");
     }
 
     private void DetermainPoolSize()

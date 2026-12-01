@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using DG.Tweening;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -10,7 +11,13 @@ using Random = System.Random;
 public class CardManager : MonoBehaviour
 {
     private SelectionManeger selectionManeger;
-    [SerializeField] private List<Card_SO> availableCards = new List<Card_SO>();
+    private List<Card_SO> availableCards = new List<Card_SO>();
+    public List<Card_SO> AvailableCards
+    {
+        get => availableCards;
+        set => availableCards = value;
+    }
+
     [SerializeField] private ParticleSystem selectionPS;
     private Card_SO currentCard;
     private GetOutlineColor getOutlineColor;
@@ -28,6 +35,8 @@ public class CardManager : MonoBehaviour
     private List<Canvas> upperCanvasList = new List<Canvas>();
     private Color startColor;
     private SelectionPSManager selectionPSManager;
+    private bool removed = false;
+    public bool IsRemoved { get => removed;}
 
 
     private void Awake()
@@ -73,12 +82,14 @@ public class CardManager : MonoBehaviour
     private void Start()
     {
         selectionManeger = SelectionManeger.instance;
-        selectionManeger.OnMatchFound += Match;
+        //selectionManeger.OnMatchFound += Match;
         getOutlineColor = GetComponentInChildren<GetOutlineColor>();
+        Debug.Log("removed: " + removed);
     }
 // Called from Taki_Powerup
     public void AssignCard(Card_SO cardSO)
     {
+        Debug.Log("Assign card: " + gameObject.name);
         currentCard = cardSO;
         backCardSprite = currentCard.GetBackSprite();
         backColor = currentCard.GetBackColor();
@@ -109,8 +120,8 @@ public class CardManager : MonoBehaviour
 
     private void FlipCard()
     {
-        isFaceUp = !CheckIfCovered();
-        //Debug.Log("is face up on flip: " + isFaceUp);
+        isFaceUp = CheckIfCovered();
+        Debug.Log("is face up on flip: " + isFaceUp);
         int randomCardIndex = UnityEngine.Random.Range(0, availableCards.Count);
         AssignCard(availableCards[randomCardIndex]);
     }
@@ -125,20 +136,24 @@ public class CardManager : MonoBehaviour
             CardManager[] tempCard = canvas.GetComponentsInChildren<CardManager>(true);
             foreach (CardManager card in tempCard)
                 upperCanvasesCards.Add(card);
+            
         }
         for (int i = 0; upperCanvasesCards.Count > i; i++)
         {
-//            Debug.Log("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
+            //           Debug.Log("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
             Rect upperRect = GetCardRect(upperCanvasesCards[i].GetComponent<RectTransform>(), 
                 upperCanvasesCards[i].GetComponentInParent<Canvas>());
+           // Debug.Log("upper card rect: " + upperRect);
             if (lowerRect.Overlaps(upperRect))
             {
-  //              Debug.LogWarning("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
-                 return true;
+                if (upperCanvasesCards[i].gameObject.GetComponent<CardManager>().IsRemoved)
+                    return true;
+              // Debug.LogWarning("uppercanvas GO instenceID: " + upperCanvasesCards[i].gameObject.GetInstanceID());
+                    return false;
             }
-               
+
         }
-        return false;
+        return true;
     }
 
     private Rect GetCardRect(RectTransform card, Canvas canvas)
@@ -188,7 +203,14 @@ public class CardManager : MonoBehaviour
         materialTransition.StartCoroutine(materialTransition.UnselectMaterial());
         materialTransition.IsSelected =  false;
     }
-    private void Match(object sender, SelectionManeger.OnMatchFoundArg arg)
+//calleeed from MatchSequence
+    public void MatchCard()
+    {
+        selectionPSManager.PlayFX();
+        removed = true;
+        //OnDisable();
+    }
+    /*private void Match(object sender, SelectionManeger.OnMatchFoundArg arg)
     {
         bool isMatch = false;
         for (int i = 0; i < arg.matchedCards.Count; i++)
@@ -218,16 +240,18 @@ public class CardManager : MonoBehaviour
         }
 
         FlipLowerCanvasCards();
-    }
+    }*/
     
 
-    
-    private void FlipLowerCanvasCards()
+    //called from MatchSequence
+    public void FlipLowerCanvasCards()
     {
+        Debug.Log("FlipLowerCanvasCards");
         List<CardManager> cardsToFlip = new List<CardManager>();
         List<Canvas> lowerCanvas = new List<Canvas>();
         foreach (Canvas canvas in canvasManager.GetCanvases)
         {
+            
             if (canvas.sortingOrder < holderCanvas.sortingOrder)
             {
                 lowerCanvas.Add(canvas);
@@ -247,11 +271,25 @@ public class CardManager : MonoBehaviour
             cardsToFlip[i].FlipCard();
             Debug.Log("Flipped card in list: " + i);
         }
+        StartCoroutine(RemoveCard());
     }
 
     public (Card_SO.CardNumber, Card_SO.CardType) GetCardValues()
     {
         return (currentCard.GetCardNumber(),currentCard.GetCardType());
+    }
+
+    private IEnumerator RemoveCard()
+    {
+        ParticleSystem selectionPS = GetComponentInChildren<SelectionPSManager>().SelectionPS;
+        Debug.Log("selectionPS isnt null");
+        if (selectionPS == null)
+            Debug.Log("No selection ps!");
+        yield return new WaitUntil(() => !selectionPS.IsAlive());
+        CardPile cardPile = GetComponentInParent<CardPile>();
+        cardPile.CardsInPlay--;
+        Debug.Log("Removed card: " + cardPile.CardsInPlay);
+        Destroy(gameObject);
     }
 
     private void OnDrawGizmos()

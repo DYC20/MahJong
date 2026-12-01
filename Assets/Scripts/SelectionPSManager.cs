@@ -9,6 +9,7 @@ public class SelectionPSManager : MonoBehaviour
     [SerializeField] private Material selectionPSMaterial;
     private Material newMaterial;
     private ParticleSystem  selectionParticles;
+    public ParticleSystem SelectionPS => selectionParticles;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

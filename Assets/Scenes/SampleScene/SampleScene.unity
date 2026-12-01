@@ -124,7 +124,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4334339819353984195, guid: f1ab7065414099445b3af0c497b2dccb, type: 3}
   m_PrefabInstance: {fileID: 1638718733855890222}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1496550791}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e2481c9a0088c8d4394b0d2afdd9989d, type: 3}
@@ -463,6 +463,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CardsPool
   cardPrefab: {fileID: 2202377452521266768, guid: 842c0c35627318a4a83f7aa254002215, type: 3}
+  availableCardsPool:
+  - {fileID: 11400000, guid: fa90fb5071e2a79438dedf3a82bfd298, type: 2}
+  - {fileID: 11400000, guid: 4ea6cc0b82794f44aa7ba8354f5989ca, type: 2}
 --- !u!1 &1265718494 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3853025766379577643, guid: a71477710deee9946af1495ffae4a545, type: 3}
@@ -898,6 +901,25 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 2
   m_TargetDisplay: 0
+--- !u!1 &1496550791 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 681562082848998076, guid: f1ab7065414099445b3af0c497b2dccb, type: 3}
+  m_PrefabInstance: {fileID: 1638718733855890222}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1496550793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1496550791}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e415f6e708082a47a6fbc47849e47bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MatchSequence
+  duration: 0.5
+  endPosition: {x: 0, y: 50}
 --- !u!114 &1600625811 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6157189367753814696, guid: a71477710deee9946af1495ffae4a545, type: 3}
@@ -1193,7 +1215,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 681562082848998076, guid: f1ab7065414099445b3af0c497b2dccb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1496550793}
   m_SourcePrefab: {fileID: 100100000, guid: f1ab7065414099445b3af0c497b2dccb, type: 3}
 --- !u!1001 &5746153481391082247
 PrefabInstance:

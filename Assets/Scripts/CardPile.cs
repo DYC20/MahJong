@@ -16,7 +16,9 @@ public class CardPile : MonoBehaviour
     [SerializeField] private float padding;
     [SerializeField] private bool previewGrid;
     private int cardsInPlay;
-    public int CardsInPlay  { get { return cardsInPlay; } }
+    public int CardsInPlay  { get => cardsInPlay;
+        set => cardsInPlay = value; 
+    }
     bool isRandom;
     private Vector2 gridSize;
     private Vector2 gridPosition;
@@ -105,12 +107,13 @@ public class CardPile : MonoBehaviour
         for (int index = 0; index < cardsInPlay; index++)
         {
             card = cardsInPile[index];
+            Debug.Log("card pile: " + gameObject.name +" index: " + index);
             if (card.IsFaceUp)
             {
                 faceUpCards.Add(card);
             }
         }
-        Debug.Log("card pile face up list: " + faceUpCards.Count);
+        Debug.Log("card pile: " + gameObject.name + "face up list: " + faceUpCards.Count);
         return faceUpCards;
     }
 

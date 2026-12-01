@@ -106,20 +106,23 @@ public class SelectionManeger : MonoBehaviour
             int amount =  selectedCards.Count;
             Card_SO.CardNumber cardNumber = selectedCards[0].GetCardValues().Item1;
             Card_SO.CardType cardType = selectedCards[0].GetCardValues().Item2;
+            Debug.LogWarning("MATCH | selected Cards before Invoke: " + selectedCards.Count);
             OnMatchFound?.Invoke(this, new OnMatchFoundArg
             {
                 cardsMatchedAmount = amount,  matchedCards = selectedCards, cardNumber = cardNumber,  cardType = cardType
             });
-            
+            Debug.LogWarning("MATCH | selected Cards On match: " + selectedCards.Count);
             for (int j = 0; j < selectedCards.Count; j++)
             {
+                Debug.LogWarning("MATCH | selected Cards: " + selectedCards[j]);
                 selectedCards[j].UnselectCard();
             }
             selectedCards.Clear();
             selectionIndices.Clear();
             availableIndex.Clear();
             nextSelectionIndex = 0;
-            Debug.LogWarning("MATCH");
+            Debug.LogWarning("MATCH | selected Cards: " + selectedCards.Count + " selection Indices:  " + selectedCards.Count +
+                             " available Index: " + availableIndex.Count + " next Selection Index: " + nextSelectionIndex);
         }
     }
 
