@@ -1,0 +1,1352 @@
+fileFormatVersion: 2
+guid: 0c55122ce0ec8664481241d000174aed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3899934752906236737
+    second: Icons_Atlas_0
+  - first:
+      213: 8120019105067377017
+    second: Icons_Atlas_1
+  - first:
+      213: 1796721858030804758
+    second: Icons_Atlas_2
+  - first:
+      213: -5502254753851767738
+    second: Icons_Atlas_3
+  - first:
+      213: 5379542620723517482
+    second: Icons_Atlas_4
+  - first:
+      213: 8601272075279170741
+    second: Icons_Atlas_5
+  - first:
+      213: -7420757872091621287
+    second: Icons_Atlas_6
+  - first:
+      213: 631516206654321581
+    second: Icons_Atlas_7
+  - first:
+      213: 218833446357854904
+    second: Icons_Atlas_8
+  - first:
+      213: 7236869636254715156
+    second: Icons_Atlas_9
+  - first:
+      213: 5781017288894660579
+    second: Icons_Atlas_10
+  - first:
+      213: -5357259876982611189
+    second: Icons_Atlas_11
+  - first:
+      213: -2462982406111525138
+    second: Icons_Atlas_12
+  - first:
+      213: 7876730610166311986
+    second: Icons_Atlas_13
+  - first:
+      213: 8897828840221113656
+    second: Icons_Atlas_14
+  - first:
+      213: 4424802800015391710
+    second: Icons_Atlas_15
+  - first:
+      213: -7265664781116792778
+    second: Icons_Atlas_16
+  - first:
+      213: 9194045019869077575
+    second: Icons_Atlas_17
+  - first:
+      213: -4878383720665265930
+    second: Icons_Atlas_18
+  - first:
+      213: 8455626621861368351
+    second: Icons_Atlas_19
+  - first:
+      213: -6049339532694218971
+    second: Icons_Atlas_20
+  - first:
+      213: 112082913165272995
+    second: Icons_Atlas_21
+  - first:
+      213: 4322451537936489861
+    second: Icons_Atlas_22
+  - first:
+      213: 5645814783023129667
+    second: Icons_Atlas_23
+  - first:
+      213: 7573529178824663192
+    second: Icons_Atlas_24
+  - first:
+      213: -3895140392691256128
+    second: Icons_Atlas_25
+  - first:
+      213: 7537386260177128261
+    second: Icons_Atlas_26
+  - first:
+      213: -2864286162846851895
+    second: Icons_Atlas_27
+  - first:
+      213: -2293022768791237752
+    second: Icons_Atlas_28
+  - first:
+      213: -7859780149380848002
+    second: Icons_Atlas_29
+  - first:
+      213: -435503302105118203
+    second: Icons_Atlas_30
+  - first:
+      213: -8634970754483838671
+    second: Icons_Atlas_31
+  - first:
+      213: -5740060317401086119
+    second: Icons_Atlas_32
+  - first:
+      213: -2287628804155206649
+    second: Icons_Atlas_33
+  - first:
+      213: -400967352377663543
+    second: Icons_Atlas_34
+  - first:
+      213: 3802638257788998901
+    second: Icons_Atlas_35
+  - first:
+      213: 6212312255310502362
+    second: Icons_Atlas_36
+  - first:
+      213: -7138597205824779248
+    second: Icons_Atlas_37
+  - first:
+      213: -2801982673855624176
+    second: Icons_Atlas_38
+  - first:
+      213: -2781129221726548818
+    second: Icons_Atlas_39
+  - first:
+      213: -6549559361591988088
+    second: Icons_Atlas_40
+  - first:
+      213: -9097330549641807928
+    second: Icons_Atlas_41
+  - first:
+      213: 7283447489912067489
+    second: Icons_Atlas_42
+  - first:
+      213: 3190497447168764050
+    second: Icons_Atlas_43
+  - first:
+      213: 2701249658830822535
+    second: Icons_Atlas_44
+  - first:
+      213: 2656760015750993510
+    second: Icons_Atlas_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Icons_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 887
+        width: 143
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbca2d54106a0e9c0800000000000000
+      internalID: -3899934752906236737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 892
+        width: 163
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9712de6ba5a10b070800000000000000
+      internalID: 8120019105067377017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 890
+        width: 159
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f1b1ca20d3fe810800000000000000
+      internalID: 1796721858030804758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 903
+        width: 132
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64406fc147014a3b0800000000000000
+      internalID: -5502254753851767738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 904
+        width: 135
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a289c42f289f7aa40800000000000000
+      internalID: 5379542620723517482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 902
+        width: 151
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc7087816bdd5770800000000000000
+      internalID: 8601272075279170741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 905
+        width: 151
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9589bcd380c240990800000000000000
+      internalID: -7420757872091621287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 891
+        width: 135
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3788fd4a893c800800000000000000
+      internalID: 631516206654321581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 897
+        width: 131
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba622b2cd3790300800000000000000
+      internalID: 218833446357854904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 881
+        width: 169
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dc5c277968e6460800000000000000
+      internalID: 7236869636254715156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 676
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef35f8589c4a3050800000000000000
+      internalID: 5781017288894660579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 667
+        width: 131
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03affe968037a5b0800000000000000
+      internalID: -5357259876982611189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 672
+        width: 49
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee68fa31d8ab1ddd0800000000000000
+      internalID: -2462982406111525138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 688
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ca86ad1c4cf4d60800000000000000
+      internalID: 7876730610166311986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 686
+        width: 163
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dfa9dff207b7b70800000000000000
+      internalID: 8897828840221113656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 667
+        width: 124
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb3218f3be086d30800000000000000
+      internalID: 4424802800015391710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 679
+        width: 137
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630a770706c2b2b90800000000000000
+      internalID: -7265664781116792778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 677
+        width: 161
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740ee32cb3fc79f70800000000000000
+      internalID: 9194045019869077575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 676
+        width: 120
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8c2b35adf7c4cb0800000000000000
+      internalID: -4878383720665265930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 676
+        width: 143
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12126ddc9b685570800000000000000
+      internalID: 8455626621861368351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 460
+        width: 139
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527980ceebd6c0ca0800000000000000
+      internalID: -6049339532694218971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 470
+        width: 155
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a76b90d0d23e8100800000000000000
+      internalID: 112082913165272995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 468
+        width: 145
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d9b8db5ce6cfb30800000000000000
+      internalID: 4322451537936489861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 469
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3442eb1e1a6f95e40800000000000000
+      internalID: 5645814783023129667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 459
+        width: 140
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89066ef69a49a1960800000000000000
+      internalID: 7573529178824663192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 461
+        width: 155
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4bc5f337ea1f9c0800000000000000
+      internalID: -3895140392691256128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 458
+        width: 156
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b84cc6edc2a9860800000000000000
+      internalID: 7537386260177128261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 454
+        width: 139
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc527819e20048d0800000000000000
+      internalID: -2864286162846851895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 462
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bc054d0fb8d20e0800000000000000
+      internalID: -2293022768791237752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_29
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 458
+        width: 155
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76ec77d8937ce290800000000000000
+      internalID: -7859780149380848002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_30
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 234
+        width: 166
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ac38bdd08c4f9f0800000000000000
+      internalID: -435503302105118203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_31
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 234
+        width: 166
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131aa1d49db6a2880800000000000000
+      internalID: -8634970754483838671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_32
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 234
+        width: 166
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9570effad853750b0800000000000000
+      internalID: -5740060317401086119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_33
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 235
+        width: 156
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704906619b5b040e0800000000000000
+      internalID: -2287628804155206649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_34
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 243
+        width: 134
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf1003415a7f6af0800000000000000
+      internalID: -400967352377663543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_35
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 241
+        width: 161
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4d2d4295fa5c430800000000000000
+      internalID: 3802638257788998901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_36
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 241
+        width: 160
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9969bf411963650800000000000000
+      internalID: 6212312255310502362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_37
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 236
+        width: 159
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cc738c9ab9eec90800000000000000
+      internalID: -7138597205824779248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_38
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 237
+        width: 159
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c490a8a9b5d19d0800000000000000
+      internalID: -2801982673855624176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_39
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 244
+        width: 163
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacc78835b17769d0800000000000000
+      internalID: -2781129221726548818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_40
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 36
+        width: 166
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880b9f0367a4b15a0800000000000000
+      internalID: -6549559361591988088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_41
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 33
+        width: 163
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c77a48901acfb180800000000000000
+      internalID: -9097330549641807928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_42
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 36
+        width: 132
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a55b6817e0041560800000000000000
+      internalID: 7283447489912067489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_43
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 61
+        width: 159
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298e843368ce64c20800000000000000
+      internalID: 3190497447168764050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_44
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 75
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c914cb044cc7520800000000000000
+      internalID: 2701249658830822535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons_Atlas_45
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 75
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6669c408825bed420800000000000000
+      internalID: 2656760015750993510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icons_Atlas_0: -3899934752906236737
+      Icons_Atlas_1: 8120019105067377017
+      Icons_Atlas_10: 5781017288894660579
+      Icons_Atlas_11: -5357259876982611189
+      Icons_Atlas_12: -2462982406111525138
+      Icons_Atlas_13: 7876730610166311986
+      Icons_Atlas_14: 8897828840221113656
+      Icons_Atlas_15: 4424802800015391710
+      Icons_Atlas_16: -7265664781116792778
+      Icons_Atlas_17: 9194045019869077575
+      Icons_Atlas_18: -4878383720665265930
+      Icons_Atlas_19: 8455626621861368351
+      Icons_Atlas_2: 1796721858030804758
+      Icons_Atlas_20: -6049339532694218971
+      Icons_Atlas_21: 112082913165272995
+      Icons_Atlas_22: 4322451537936489861
+      Icons_Atlas_23: 5645814783023129667
+      Icons_Atlas_24: 7573529178824663192
+      Icons_Atlas_25: -3895140392691256128
+      Icons_Atlas_26: 7537386260177128261
+      Icons_Atlas_27: -2864286162846851895
+      Icons_Atlas_28: -2293022768791237752
+      Icons_Atlas_29: -7859780149380848002
+      Icons_Atlas_3: -5502254753851767738
+      Icons_Atlas_30: -435503302105118203
+      Icons_Atlas_31: -8634970754483838671
+      Icons_Atlas_32: -5740060317401086119
+      Icons_Atlas_33: -2287628804155206649
+      Icons_Atlas_34: -400967352377663543
+      Icons_Atlas_35: 3802638257788998901
+      Icons_Atlas_36: 6212312255310502362
+      Icons_Atlas_37: -7138597205824779248
+      Icons_Atlas_38: -2801982673855624176
+      Icons_Atlas_39: -2781129221726548818
+      Icons_Atlas_4: 5379542620723517482
+      Icons_Atlas_40: -6549559361591988088
+      Icons_Atlas_41: -9097330549641807928
+      Icons_Atlas_42: 7283447489912067489
+      Icons_Atlas_43: 3190497447168764050
+      Icons_Atlas_44: 2701249658830822535
+      Icons_Atlas_45: 2656760015750993510
+      Icons_Atlas_5: 8601272075279170741
+      Icons_Atlas_6: -7420757872091621287
+      Icons_Atlas_7: 631516206654321581
+      Icons_Atlas_8: 218833446357854904
+      Icons_Atlas_9: 7236869636254715156
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
