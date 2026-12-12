@@ -206,7 +206,14 @@ public class CardManager : MonoBehaviour
 //calleeed from MatchSequence
     public void MatchCard()
     {
+        CardPile cardPile = GetComponentInParent<CardPile>();
+        if (cardPile == null)
+        {
+            Debug.Log("CardPile is null");
+        }
+        cardPile.RemoveCardFromPile(gameObject.GetComponent<CardManager>());
         selectionPSManager.PlayFX();
+
         removed = true;
         //OnDisable();
     }

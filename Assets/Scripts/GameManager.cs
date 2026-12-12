@@ -13,6 +13,8 @@ public class GameManager : MonoBehaviour
     private int numberMatchMultiplier;
     private int matchIndex;
     private int lastMatchIndex;
+    private int overAllNuberOfMatchedCards;
+    public int GetoverAllNumberOfMatchedCards => overAllNuberOfMatchedCards;
     Card_SO.CardNumber lastMatchNumber = new Card_SO.CardNumber();
     Card_SO.CardType lastMatchType = new Card_SO.CardType();
     BalanceState state = new BalanceState();
@@ -44,6 +46,7 @@ public class GameManager : MonoBehaviour
         lastMatchNumber = Card_SO.CardNumber.N_A;
         lastMatchType = Card_SO.CardType.N_A;
         points = 0;
+        overAllNuberOfMatchedCards = 0;
         state = BalanceState.balanced;
         scoreText.text = points.ToString();
     }
@@ -79,6 +82,8 @@ public class GameManager : MonoBehaviour
         scoreText.text = points.ToString();
         lastMatchNumber = currentNumber;
         lastMatchType = currentType;
+        overAllNuberOfMatchedCards += arg.cardsMatchedAmount;
+        Debug.Log("matched Cards in GM: " + overAllNuberOfMatchedCards);
     }
 
     public void SubtractPoints(int amount)

@@ -23,7 +23,8 @@ public class CardPile : MonoBehaviour
     private Vector2 gridSize;
     private Vector2 gridPosition;
     private CardsPool  cardsPool;
-    private CardManager[] cardsInPile;
+    private CardManager[] cardsInPileArray;
+    private List<CardManager> cardsInPileList = new List<CardManager>();
     private CardManager card;
     private List<CardManager> faceUpCards = new List<CardManager>();
 
@@ -75,7 +76,12 @@ public class CardPile : MonoBehaviour
         if (cardsInPlay <= 0) return;
         cardsPool = CardsPool.instance;
         CreateGrid();
-        cardsInPile = GetComponentsInChildren<CardManager>(true);
+        
+        cardsInPileArray = GetComponentsInChildren<CardManager>(true);
+        for (int i = 0; i < cardsInPileArray.Length; i++)
+        {
+            cardsInPileList.Add(cardsInPileArray[i]);
+        }
 
         int side = Mathf.FloorToInt(Mathf.Sqrt(cardsInPlay));
         RectTransform prefabRect = cardsPool.cardPrefab.GetComponent<RectTransform>();
@@ -87,7 +93,7 @@ public class CardPile : MonoBehaviour
             int row = index / side;
             int column = index % side;
             //RectTransform card = Instantiate(cardPrefab, transform, false).GetComponent<RectTransform>();
-            card = cardsInPile[index];
+            card = cardsInPileList[index];
                 
             RectTransform cardRect = card.GetComponent<RectTransform>();
 
@@ -106,7 +112,7 @@ public class CardPile : MonoBehaviour
         faceUpCards.Clear();
         for (int index = 0; index < cardsInPlay; index++)
         {
-            card = cardsInPile[index];
+            card = cardsInPileList[index];
             Debug.Log("card pile: " + gameObject.name +" index: " + index);
             if (card.IsFaceUp)
             {
@@ -117,10 +123,17 @@ public class CardPile : MonoBehaviour
         return faceUpCards;
     }
 
-    /*public void RemoveCards(CardManager card_01, CardManager card_02)
+    public void RemoveCardFromPile(CardManager cardManager)
     {
-
-    }*/
+        for (int i = 0; i < cardsInPileList.Count; i++)
+        {
+            if (cardsInPileList[i] == cardManager)
+            {
+                cardsInPileList.RemoveAt(i);
+                Debug.Log("removed card pile: " + gameObject.name + " index: " + i + " card in pile count: " + cardsInPileList.Count);
+            }
+        }
+    }
 
     void OnDrawGizmos()
     {

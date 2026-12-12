@@ -8,6 +8,7 @@ public class MatchSequence : MonoBehaviour
     private List<CardManager> matchedCards;
     [Header("Animation Settings")]
     [SerializeField] private float duration;
+    [SerializeField] private Ease scaleEase;
     [SerializeField] private Vector2 endPosition;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -30,9 +31,8 @@ public class MatchSequence : MonoBehaviour
         {
             RectTransform cardRect = cards[i].gameObject.GetComponent<RectTransform>();
             _cards.Add(cards[i]);
-            seq.Append(cardRect.DOAnchorPos(cardRect.anchoredPosition + endPosition, duration))
-                .Join(cardRect.DOScale(Vector3.zero, duration * 2))
-                .AppendCallback(cards[i].MatchCard)
+            seq.Append(cardRect.DOScale(Vector3.zero, duration).SetEase(scaleEase))
+                .JoinCallback(cards[i].MatchCard)
                 .AppendCallback(cards[i].FlipLowerCanvasCards);
         }
     }

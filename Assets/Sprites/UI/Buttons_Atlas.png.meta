@@ -32,6 +32,9 @@ TextureImporter:
   - first:
       213: -7642901589917904128
     second: Buttons_Atlas_9
+  - first:
+      213: -5499317178906118751
+    second: Buttons_Atlas_10
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -301,13 +304,13 @@ TextureImporter:
       name: Buttons_Atlas_6
       rect:
         serializedVersion: 2
-        x: 169
+        x: 83
         y: 55
         width: 302
         height: 302
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 141, y: 142, z: 141, w: 141}
       customData: 
       outline: []
       physicsShape: []
@@ -323,13 +326,13 @@ TextureImporter:
       name: Buttons_Atlas_7
       rect:
         serializedVersion: 2
-        x: 598
+        x: 449
         y: 58
         width: 297
         height: 296
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 138, y: 139, z: 138, w: 139}
       customData: 
       outline: []
       physicsShape: []
@@ -345,13 +348,13 @@ TextureImporter:
       name: Buttons_Atlas_8
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 809
         y: 57
         width: 297
         height: 297
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 139, y: 140, z: 141, w: 141}
+      border: {x: 141, y: 138, z: 136, w: 139}
       customData: 
       outline: []
       physicsShape: []
@@ -367,13 +370,13 @@ TextureImporter:
       name: Buttons_Atlas_9
       rect:
         serializedVersion: 2
-        x: 1447
+        x: 1170
         y: 55
         width: 302
         height: 302
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 141, y: 141, z: 143, w: 140}
+      border: {x: 140, y: 140, z: 136, w: 139}
       customData: 
       outline: []
       physicsShape: []
@@ -385,11 +388,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Buttons_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 55
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 142, y: 140, z: 143, w: 139}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5f81499208ea3b0800000000000000
+      internalID: -5499317178906118751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 411f0c06505e73946a5220480b925db6
+    spriteID: 98359ef1d9f29604b8d4c3b2997fcb72
     internalID: 0
     vertices: []
     indices: 
@@ -401,6 +426,7 @@ TextureImporter:
     nameFileIdTable:
       Buttons_Atlas_0: -4813235246971920459
       Buttons_Atlas_1: 4842918489858374381
+      Buttons_Atlas_10: -5499317178906118751
       Buttons_Atlas_2: 1194279988108483420
       Buttons_Atlas_3: 7444194485038730237
       Buttons_Atlas_4: -1982999313591596964
